@@ -1,0 +1,25 @@
+/Users/pray/Documents/ChatGPT/视触融合/工作资料/A1M_分支复核 连接设备后开始 连接机械臂和双摄，核对空爪与净空后使能并回初始位。
+VISIBLE false ONLINE true CONNECTED false CAMERA false
+INTERFACE 148 assertions
+SNAP 工作台 2620 1724
+SNAP 手动紧凑 1990 1364
+SNAP 标定-待机 1990 1364
+SNAP 标定-历史验收 1990 1364
+SNAP 标定-实机入口自检 1990 1364
+SNAP 标定-低位采样 1990 1364
+SNAP 标定-紧凑 1990 1364
+SNAP 标定-宽版 2620 1724
+SNAP 标定-上次低位 2620 1724
+SNAP 相机标定-待机 1990 1364
+SNAP 相机标定-桌面巡拍 1990 1364
+SNAP 相机标定-双摄采集 1990 1364
+SNAP 相机标定-腕部 1990 1364
+SNAP 相机标定-双摄结果 2620 1724
+SNAP 相机标定-全局 2620 1724
+SNAP 自动-恢复 2620 1724
+SNAP 设置-运动 1340 1164
+SNAP 设置-对准 1340 1164
+SNAP 设置-视觉 1340 1164
+SNAP 设置-保护 1340 1164
+SNAP 设置-控制器 1340 1164
+SNAP 设置-模块 1340 1164

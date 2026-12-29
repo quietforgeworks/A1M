@@ -1,0 +1,111 @@
+ai_mcp_local.py:2 F401 import argparse,base64,json,os,socket,stat,sys `sys` imported but unused
+ai_supervisor.py:4 F401 import argparse,base64, contextlib,json,math,os,secrets,signal,socketserver,sys,tempfile,time `contextlib` imported but unused
+camera.py:563 SIM102 if cached is not None and (now - cached[0]) < 3.0: Use a single `if` statement instead of nested `if` statements
+cartesian_sweep.py:245 B023 self.notify('robotune 自动调参',detail,.47+.28*(j+fraction)/len(active)) Function definition does not bind loop variable `j`
+controller.py:18 F401 from .cartesian_control import CartesianControl, pace_cartesian_axes, apply_cartesian_friction `.cartesian_control.pace_cartesian_axes` imported but unused
+controller.py:18 F401 from .cartesian_control import CartesianControl, pace_cartesian_axes, apply_cartesian_friction `.cartesian_control.apply_cartesian_friction` imported but unused
+controller.py:20 F401 from .kinematics import ArmKinematics, FKResult, gripper_frame_rotation `.kinematics.gripper_frame_rotation` imported but unused
+controller.py:235 SIM102 if snap.all_arm_ready: Use a single `if` statement instead of nested `if` statements
+desktop_bridge.py:348 PLR1714 elif event=='slip' or event=='grip_shift': Consider merging multiple comparisons: `event in {'slip', 'grip_shift'}`.
+desktop_bridge.py:633 SIM102 if self.op.sealed and not self.arm._stop_unconfirmed and getattr(self.op,"hold_requested",False): Use a single `if` statement instead of nested `if` statements
+desktop_bridge.py:966 SIM102 if (self.cancel.is_set() and self.arm and not self.arm._stop_unconfirmed Use a single `if` statement instead of nested `if` statements
+initial_pose.py:88 F401 import clearance as cl `clearance` imported but unused
+legacy_cart_motion.py:9 F401 from phase_rules import LOADED,CONTACT `phase_rules.CONTACT` imported but unused
+legacy_cart_motion.py:296 B023 checked_curve=lambda u:np.array([np.interp(u,progress,v) for v in trace.T]) Function definition does not bind loop variable `progress`
+legacy_cart_motion.py:296 B023 checked_curve=lambda u:np.array([np.interp(u,progress,v) for v in trace.T]) Function definition does not bind loop variable `trace`
+legacy_cart_motion.py:453 F401 from hardware import temperatures,CameraFault `hardware.temperatures` imported but unused
+legacy_cart_motion.py:654 B023 ready=lambda q:battery_pick_ready(task,q,position_mm) Function definition does not bind loop variable `position_mm`
+legacy_cart_motion.py:686 B023 if trim_request is not None and self._trim_paper_descent(route,b,trim_request,validate_from_live): Function definition does not bind loop variable `trim_request`
+legacy_cart_motion.py:686 B023 if trim_request is not None and self._trim_paper_descent(route,b,trim_request,validate_from_live): Function definition does not bind loop variable `route`
+legacy_cart_motion.py:686 B023 if trim_request is not None and self._trim_paper_descent(route,b,trim_request,validate_from_live): Function definition does not bind loop variable `trim_request`
+legacy_cart_motion.py:687 B023 active_ref=np.degrees(route.goal) Function definition does not bind loop variable `route`
+legacy_cart_motion.py:712 B023 if lift_watch: Function definition does not bind loop variable `lift_watch`
+legacy_cart_motion.py:713 B023 gain=float(load.pose(np.asarray(r["measured_deg"]))[0][2])-start_z Function definition does not bind loop variable `start_z`
+legacy_cart_motion.py:715 B023 lift_rows.append((gain,r["j2_blocked"])) Function definition does not bind loop variable `lift_rows`
+legacy_cart_motion.py:719 B023 self.log.note("cartesian_progress",phase=label,leg=k,**r) Function definition does not bind loop variable `k`
+legacy_cart_motion.py:723 B023 return not lift_watch or load.kind!="battery" or (load.pose(q)[0][2]-start_z>8. and abs(load.pose(q)[0][2]-start_z- Function definition does not bind loop variable `lift_watch`
+legacy_cart_motion.py:723 B023 return not lift_watch or load.kind!="battery" or (load.pose(q)[0][2]-start_z>8. and abs(load.pose(q)[0][2]-start_z- Function definition does not bind loop variable `start_z`
+legacy_cart_motion.py:723 B023 return not lift_watch or load.kind!="battery" or (load.pose(q)[0][2]-start_z>8. and abs(load.pose(q)[0][2]-start_z- Function definition does not bind loop variable `start_z`
+legacy_cart_motion.py:723 B023 return not lift_watch or load.kind!="battery" or (load.pose(q)[0][2]-start_z>8. and abs(load.pose(q)[0][2]-start_z- Function definition does not bind loop variable `tolerance`
+legacy_cart_motion.py:734 B023 region_options.update(region=lambda q:battery_pick_ready(task,q,tolerance.position_mm), Function definition does not bind loop variable `tolerance`
+legacy_cart_motion.py:745 B023 live_goal=(lambda:active_ref) if trim_request is not None else None, Function definition does not bind loop variable `active_ref`
+marker_live.py:510 SIM102 if current is not None and current is not previous_receipt and current.get("samples",0)>3: Use a single `if` statement instead of nested `if` statements
+marker_live.py:854 SIM102 if 2 <= radius <= size*.72 and .44*np.pi*radius**2 <= area <= .99*np.pi*radius**2: Use a single `if` statement instead of nested `if` statements
+marker_live.py:1023 F841 gripper=view.state["gripper"] Local variable `gripper` is assigned to but never used
+mcp_pose.py:2 F401 from types import SimpleNamespace `types.SimpleNamespace` imported but unused
+motion_identification.py:4 F401 import math `math` imported but unused
+policy.py:323 SIM102 if reset_home: Use a single `if` statement instead of nested `if` statements
+protection.py:2 F401 import json,math `math` imported but unused
+r1line/__init__.py:2 F401 from .core import Model,Line,Sequence,Tune `.core.Model` imported but unused; consider removing, adding to `__all__`, or using a redundant alias
+r1line/__init__.py:2 F401 from .core import Model,Line,Sequence,Tune `.core.Line` imported but unused; consider removing, adding to `__all__`, or using a redundant alias
+r1line/__init__.py:2 F401 from .core import Model,Line,Sequence,Tune `.core.Sequence` imported but unused; consider removing, adding to `__all__`, or using a redundant alias
+r1line/__init__.py:2 F401 from .core import Model,Line,Sequence,Tune `.core.Tune` imported but unused; consider removing, adding to `__all__`, or using a redundant alias
+r1line/__init__.py:3 F401 from .calibrate import Profile `.calibrate.Profile` imported but unused; consider removing, adding to `__all__`, or using a redundant alias
+r1line/friction.py:145 B023 errors=lambda x:[float(np.sqrt(np.mean(x[a]**2))) for a in groups] Function definition does not bind loop variable `groups`
+r1line/history.py:8 F401 import time `time` imported but unused
+r1line/host.py:461 SIM102 elif np.any(drive): Use a single `if` statement instead of nested `if` statements
+r1line/host.py:467 SIM102 if drive is not None: Use a single `if` statement instead of nested `if` statements
+r1line/identify.py:5 F401 from .core import vec, BASE, AX, K, KK, XYZ, TOOL, OFFSET, norm, Tune `.core.TOOL` imported but unused
+r1line/identify.py:5 F401 from .core import vec, BASE, AX, K, KK, XYZ, TOOL, OFFSET, norm, Tune `.core.OFFSET` imported but unused
+r1line/identify.py:5 F401 from .core import vec, BASE, AX, K, KK, XYZ, TOOL, OFFSET, norm, Tune `.core.Tune` imported but unused
+r1line/monitor.py:5 F401 from dataclasses import asdict `dataclasses.asdict` imported but unused
+r1line/response.py:110 B023 u=np.tanh(v/k) Function definition does not bind loop variable `v`
+r1line/response.py:111 B023 return .5*((fp+fn)*u+(fp-fn)*u*u)+np.where(v>=0.,bp,bn)*v+b+rotor*a Function definition does not bind loop variable `v`
+r1line/response.py:111 B023 return .5*((fp+fn)*u+(fp-fn)*u*u)+np.where(v>=0.,bp,bn)*v+b+rotor*a Function definition does not bind loop variable `v`
+r1line/response.py:111 B023 return .5*((fp+fn)*u+(fp-fn)*u*u)+np.where(v>=0.,bp,bn)*v+b+rotor*a Function definition does not bind loop variable `a`
+r1line/response.py:114 B023 opt=least_squares(lambda z:(estimate(z)-y)[m],[seed,seed,.01,.01,v0,0.,0.], Function definition does not bind loop variable `y`
+r1line/response.py:114 B023 opt=least_squares(lambda z:(estimate(z)-y)[m],[seed,seed,.01,.01,v0,0.,0.], Function definition does not bind loop variable `m`
+recording/storage.py:271 SIM102 if keep and ok and not self._failed and self.frame_count > 0 and self.path.is_file(): Use a single `if` statement instead of nested `if` statements
+startup_motion.py:106 B023 if c>=n:raise ValueError('启动路径靠近'+key[0]+'，保持静止') Function definition does not bind loop variable `c`
+startup_motion.py:106 B023 if c>=n:raise ValueError('启动路径靠近'+key[0]+'，保持静止') Function definition does not bind loop variable `key`
+startup_motion.py:107 B023 raise ValueError(f'启动路径无法确认部件 {key[0]}、{key[1]} 可分离，保持静止') Function definition does not bind loop variable `key`
+startup_motion.py:107 B023 raise ValueError(f'启动路径无法确认部件 {key[0]}、{key[1]} 可分离，保持静止') Function definition does not bind loop variable `key`
+url_camera.py:2 F401 import os `os` imported but unused
+usbc/__init__.py:3 F401 from .registry import read, validate, ROOT `.registry.ROOT` imported but unused; consider removing, adding to `__all__`, or using a redundant alias
+usbc/approach_pose.py:173 F401 from .cartesian import tool_frame,Unreachable `.cartesian.Unreachable` imported but unused
+usbc/approach_pose.py:391 SIM102 if not repeat and prior is not None and np.linalg.norm(prior[0]-spec.center)<6. and abs(delta(prior[1],spec.angle)) Use a single `if` statement instead of nested `if` statements
+usbc/approach_servo.py:12 F401 from .cartesian import tool_frame,Replan,Unreachable `.cartesian.Unreachable` imported but unused
+usbc/benchmark.py:3 F401 from .vision import detect,global_face,Face `.vision.Face` imported but unused
+usbc/calibration_view.py:177 SIM102 if allow_global and s.scene is not None: Use a single `if` statement instead of nested `if` statements
+usbc/components/motion/1.0.0/cartesian.py:10 F401 from ..rev123 import BACKEND as ROBOTUNE_BACKEND `..rev123.BACKEND` imported but unused
+usbc/components/motion/1.0.0/cartesian.py:80 SIM102 if step is not None: Use a single `if` statement instead of nested `if` statements
+usbc/components/position/1.0.0/alignment.py:61 SIM102 if self.latest is not None: Use a single `if` statement instead of nested `if` statements
+usbc/components/vision/1.0.1/grip_pose.py:242 SIM102 if coarse is not None: Use a single `if` statement instead of nested `if` statements
+usbc/components/vision/1.0.1/grip_pose.py:597 SIM102 if short: Use a single `if` statement instead of nested `if` statements
+usbc/components/vision/1.0.1/tracking.py:457 SIM102 if s.forecast is not None and s.scene.age<.30: Use a single `if` statement instead of nested `if` statements
+usbc/components/vision/1.0.1/vision.py:113 SIM103 if (np.ptp(wall)<24 and np.ptp(top)<34 and Return the negated condition directly
+usbc/components/vision/1.0.1/vision.py:638 SIM102 if not direct and (len(lower)>=3 or len(close)>=4 or span>184.): Use a single `if` statement instead of nested `if` statements
+usbc/components/workflow/1.0.0/cartesian_guidance.py:325 SIM102 if not job.single_stroke or np.linalg.norm(lead)>.18: Use a single `if` statement instead of nested `if` statements
+usbc/components/workflow/1.0.0/cartesian_guidance.py:383 SIM102 if (not job.occupied and not job.engaged and not job.edge_mode Use a single `if` statement instead of nested `if` statements
+usbc/components/workflow/1.0.0/cartesian_guidance.py:738 SIM102 if not aligned_reference and (not job.single_stroke or np.linalg.norm(lead)>.18): Use a single `if` statement instead of nested `if` statements
+usbc/components/workflow/1.0.0/tasks.py:956 SIM102 if (self.fixed_grip is None and not moving and getattr(self,'plug_axis',None) is not None Use a single `if` statement instead of nested `if` statements
+usbc/components/workflow/1.0.0/tasks.py:1292 SIM102 if any(getattr(s,'source','marks')=='housing' for s in self.seats.samples): Use a single `if` statement instead of nested `if` statements
+usbc/continuation.py:6 F401 import time `time` imported but unused
+usbc/depth_recovery.py:11 F401 import math `math` imported but unused
+usbc/face_fit.py:13 F401 from .geometry_usb import Target,project,camera,delta,edge_target `.geometry_usb.edge_target` imported but unused
+usbc/free_entry.py:4 F401 import math `math` imported but unused
+usbc/free_entry.py:233 SIM102 if getattr(job,'early_load',False): Use a single `if` statement instead of nested `if` statements
+usbc/global_motion.py:460 SIM102 if not self.pending and len(qualifying)>1 and np.linalg.norm(qualifying[0].xy-qualifying[1].xy)>10: Use a single `if` statement instead of nested `if` statements
+usbc/high_recovery.py:55 SIM102 if not first: Use a single `if` statement instead of nested `if` statements
+usbc/insertion_guard.py:1016 SIM102 if relocation is not None and time.monotonic_ns()-start>300_000_000: Use a single `if` statement instead of nested `if` statements
+usbc/insertion_guard.py:1409 SIM102 if visual_retry and (height<=2.4 or float((job.arm.commanded_tip()-current)@normal)<=2.4): Use a single `if` statement instead of nested `if` statements
+usbc/model_preview.py:270 SIM102 elif 0<=stamp-self.last_center_stamp<300_000_000: Use a single `if` statement instead of nested `if` statements
+usbc/model_preview.py:391 SIM102 if (opening>=.18 or part in (2,3) or (part==0 and not arm.manual_view) Use a single `if` statement instead of nested `if` statements
+usbc/occupied.py:42 F841 n=len(dots) Local variable `n` is assigned to but never used
+usbc/post_safety.py:134 SIM102 if axis<.93 or getattr(face,'post_error_px',np.inf)>1.35: Use a single `if` statement instead of nested `if` statements
+usbc/post_safety.py:159 SIM103 if v is None or v['slit']>=5 or _hand(v):return False Return the condition `not (v is None or v['slit'] >= 5 or _hand(v))` directly
+usbc/recenter.py:7 F401 from .geometry_usb import camera,tip_pose,tool_offset,top `.geometry_usb.top` imported but unused
+usbc/replay_dec24.py:7 F401 from .vision import global_face `.vision.global_face` imported but unused
+usbc/replay_grip.py:2 F401 import cv2 as cv,numpy as np,csv,json,time `time` imported but unused
+usbc/replay_grip.py:4 F401 from .vision import detect,global_face,Face `.vision.Face` imported but unused
+usbc/replay_grip.py:5 F401 from .geometry_usb import Target,profile,edge_target,grip_sample `.geometry_usb.Target` imported but unused
+usbc/replay_grip.py:15 F841 cfg=profile();last=0;prior=None Local variable `prior` is assigned to but never used
+usbc/rim_choice.py:11 F401 import math `math` imported but unused
+usbc/search.py:4 F401 from .geometry_usb import orientation,yaw `.geometry_usb.yaw` imported but unused
+usbc/seat_proof.py:224 SIM102 if depth<goal-.30: Use a single `if` statement instead of nested `if` statements
+usbc/stable_view.py:3 F401 import math,time `math` imported but unused
+usbc/stable_view.py:19 SIM102 if reverse and np.linalg.norm(q-previous)>5.: Use a single `if` statement instead of nested `if` statements
+usbc/three_marks.py:23 PLR1714 if k==i or k==j:continue Consider merging multiple comparisons: `k in (i, j)`. Use a `set` if the elements are hashable.
+usbc/world_model.py:9 F401 import time `time` imported but unused
+usbc/world_model.py:12 F401 from .geometry_usb import delta,profile `.geometry_usb.delta` imported but unused
+usbc/world_model.py:12 F401 from .geometry_usb import delta,profile `.geometry_usb.profile` imported but unused

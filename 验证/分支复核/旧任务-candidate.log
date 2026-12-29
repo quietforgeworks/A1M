@@ -1,0 +1,122 @@
+................F............FF.F........F.F...........F................ [ 13%]
+........................................................................ [ 26%]
+........................................................................ [ 39%]
+........................................................................ [ 53%]
+........................................................................ [ 66%]
+........................................................................ [ 79%]
+........................................................................ [ 92%]
+........................F...........FF.                                  [100%]
+=================================== FAILURES ===================================
+___________ test_command_is_not_available_without_enabled_manual_arm ___________
+offline_tests/test_cartesian_sweep.py:40: in test_command_is_not_available_without_enabled_manual_arm
+    assert any(c.kwargs.get('microCalibration',{}).get('applied') is False for c in send.call_args_list)
+E   assert False
+E    +  where False = any(<generator object test_command_is_not_available_without_enabled_manual_arm.<locals>.<genexpr> at 0x10a53e880>)
+_____________________ test_automatic_alignment_opt_in_only _____________________
+offline_tests/test_cartesian_alignment_friction.py:59: in test_automatic_alignment_opt_in_only
+    assert np.count_nonzero(cycle()) == len(CURVES)
+                            ^^^^^^^
+offline_tests/test_cartesian_alignment_friction.py:44: in cycle
+    assert cfg.cartesian_alignment_friction
+E   AssertionError: assert False
+E    +  where False = ArmConfig(name='arm3', side='right', enabled=True, port='/dev/cu.usbserial-FTC3SIZI', calibration=PosixPath('/Users/pr...g(mass_kg=0.67, com_link7_m=(0.0, -0.09, 0.0)), tcp_offset_xyz_m=(0.0, -0.12, 0.0), tcp_offset_rpy_rad=(0.0, 0.0, 0.0)).cartesian_alignment_friction
+______ test_cartesian_cycle_emits_compensation_on_only_the_selected_axes _______
+offline_tests/test_cartesian_friction.py:35: in test_cartesian_cycle_emits_compensation_on_only_the_selected_axes
+    before = send_cycle(False)
+             ^^^^^^^^^^^^^^^^^
+offline_tests/test_cartesian_friction.py:26: in send_cycle
+    arm.set_cartesian_target(pose.position + [0, 0, .002], automatic=automatic)
+src/r1_control/cartesian_control.py:99: in set_cartesian_target
+    return manual_route(self,xyz_m,rpy_rad,branch_ref)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/r1_control/rev123_path.py:364: in manual_route
+    snap=arm._mode_entry_feedback_locked()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/r1_control/controller.py:537: in _mode_entry_feedback_locked
+    reject("no feedback from this connection")
+src/r1_control/controller.py:529: in reject
+    raise RuntimeError(f"{self.name}: cannot enter active mode: {reason}")
+E   RuntimeError: arm3: cannot enter active mode: no feedback from this connection
+________________________ test_motor_fields_and_restore _________________________
+offline_tests/test_cartesian_robotune.py:31: in test_motor_fields_and_restore
+    arm.set_cartesian_target(pose.position,pose.rpy)
+src/r1_control/cartesian_control.py:99: in set_cartesian_target
+    return manual_route(self,xyz_m,rpy_rad,branch_ref)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/r1_control/rev123_path.py:364: in manual_route
+    snap=arm._mode_entry_feedback_locked()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/r1_control/controller.py:537: in _mode_entry_feedback_locked
+    reject("no feedback from this connection")
+src/r1_control/controller.py:529: in reject
+    raise RuntimeError(f"{self.name}: cannot enter active mode: {reason}")
+E   RuntimeError: arm3: cannot enter active mode: no feedback from this connection
+_______ test_mock_cartesian_executor_completes_and_jog_cancels_the_path ________
+offline_tests/test_r6_cartesian_trajectory.py:62: in test_mock_cartesian_executor_completes_and_jog_cancels_the_path
+    arm.set_cartesian_target(pose.position, pose.rpy)
+src/r1_control/cartesian_control.py:99: in set_cartesian_target
+    return manual_route(self,xyz_m,rpy_rad,branch_ref)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/r1_control/rev123_path.py:364: in manual_route
+    snap=arm._mode_entry_feedback_locked()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/r1_control/controller.py:537: in _mode_entry_feedback_locked
+    reject("no feedback from this connection")
+src/r1_control/controller.py:529: in reject
+    raise RuntimeError(f"{self.name}: cannot enter active mode: {reason}")
+E   RuntimeError: arm3: cannot enter active mode: no feedback from this connection
+__ test_paper_descent_trim_preserves_running_prefix_and_reaches_updated_goal ___
+offline_tests/test_r6_cartesian_trajectory.py:138: in test_paper_descent_trim_preserves_running_prefix_and_reaches_updated_goal
+    arm.set_cartesian_target(pose.position, pose.rpy)
+src/r1_control/cartesian_control.py:99: in set_cartesian_target
+    return manual_route(self,xyz_m,rpy_rad,branch_ref)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/r1_control/rev123_path.py:364: in manual_route
+    snap=arm._mode_entry_feedback_locked()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/r1_control/controller.py:537: in _mode_entry_feedback_locked
+    reject("no feedback from this connection")
+src/r1_control/controller.py:529: in reject
+    raise RuntimeError(f"{self.name}: cannot enter active mode: {reason}")
+E   RuntimeError: arm3: cannot enter active mode: no feedback from this connection
+____________________ test_desktop_keeps_cycling_until_stop _____________________
+offline_tests/test_battery_cycle.py:69: in test_desktop_keeps_cycling_until_stop
+    desktop_bridge.Desktop.battery_cycle(desktop,driver,lambda *a:None,S(note=lambda *a,**kw:None))
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: type object 'Desktop' has no attribute 'battery_cycle'
+________ test_native_close_keeps_one_goal_with_travel_and_contact_force ________
+offline_tests/test_pick_handoff.py:72: in test_native_close_keeps_one_goal_with_travel_and_contact_force
+    arm.set_cartesian_target(target.position,target.rpy)
+src/r1_control/cartesian_control.py:99: in set_cartesian_target
+    return manual_route(self,xyz_m,rpy_rad,branch_ref)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/r1_control/rev123_path.py:364: in manual_route
+    snap=arm._mode_entry_feedback_locked()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/r1_control/controller.py:537: in _mode_entry_feedback_locked
+    reject("no feedback from this connection")
+src/r1_control/controller.py:529: in reject
+    raise RuntimeError(f"{self.name}: cannot enter active mode: {reason}")
+E   RuntimeError: arm3: cannot enter active mode: no feedback from this connection
+_______ test_wrist_timestamp_uses_host_callback_or_legacy_request[True] ________
+offline_tests/test_r612_camera_events.py:115: in test_wrist_timestamp_uses_host_callback_or_legacy_request
+    assert cam.wrist.image.shape==(360,640,3)
+           ^^^^^^^^^^^^^^^
+E   AttributeError: 'NoneType' object has no attribute 'image'
+_______ test_wrist_timestamp_uses_host_callback_or_legacy_request[False] _______
+offline_tests/test_r612_camera_events.py:115: in test_wrist_timestamp_uses_host_callback_or_legacy_request
+    assert cam.wrist.image.shape==(360,640,3)
+           ^^^^^^^^^^^^^^^
+E   AttributeError: 'NoneType' object has no attribute 'image'
+=========================== short test summary info ============================
+FAILED offline_tests/test_cartesian_sweep.py::test_command_is_not_available_without_enabled_manual_arm
+FAILED offline_tests/test_cartesian_alignment_friction.py::test_automatic_alignment_opt_in_only
+FAILED offline_tests/test_cartesian_friction.py::test_cartesian_cycle_emits_compensation_on_only_the_selected_axes
+FAILED offline_tests/test_cartesian_robotune.py::test_motor_fields_and_restore
+FAILED offline_tests/test_r6_cartesian_trajectory.py::test_mock_cartesian_executor_completes_and_jog_cancels_the_path
+FAILED offline_tests/test_r6_cartesian_trajectory.py::test_paper_descent_trim_preserves_running_prefix_and_reaches_updated_goal
+FAILED offline_tests/test_battery_cycle.py::test_desktop_keeps_cycling_until_stop
+FAILED offline_tests/test_pick_handoff.py::test_native_close_keeps_one_goal_with_travel_and_contact_force
+FAILED offline_tests/test_r612_camera_events.py::test_wrist_timestamp_uses_host_callback_or_legacy_request[True]
+FAILED offline_tests/test_r612_camera_events.py::test_wrist_timestamp_uses_host_callback_or_legacy_request[False]
+10 failed, 533 passed in 19.26s

@@ -1,0 +1,24 @@
+启用模块及共享文件 258 告警 0 {}
+启用模块及共享文件 258 告警 0 {}
+Counter({'if': 8492, 'bool': 5335, 'try': 547})
+{
+  "versions": {
+    "motion": "1.0.2",
+    "vision": "1.0.3",
+    "position": "1.0.2",
+    "workflow": "1.0.3",
+    "camera": "1.0.0",
+    "drivers": "1.0.0"
+  },
+  "sha256": {
+    "motion": "eeb986ff09170b9d868b36dfcf280f2ee7e971f5036af1d4123abf2aff1bcc6d",
+    "vision": "7af08db39f1376c375b5ca423dbc3759dbe4e76af1516297c853870c75a355d7",
+    "position": "01068bc559f97dbf9c2ee9875f49ef6baf587ef1366d4b6dab82eb85529c13e2",
+    "workflow": "3bd03cdfcd1dea7d14356806a64b5318fadf99613562794692f40c3047f975a8",
+    "camera": "24b7af0833be0e3f112cfb847565ef2c4bdb824bcf36882addb33df03a6e22d6",
+    "drivers": "e2f43a257fcc114069d2c2355e70796bf32bfbeb300a8328952ad5f26955367f"
+  }
+}
+常规后端离线启动通过
+..................................................................       [100%]
+66 passed in 1.93s
