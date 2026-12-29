@@ -1,0 +1,52 @@
+{
+  "trace": [
+    {
+      "label": "首次有效观测",
+      "frame": 1,
+      "decision": "计算候选"
+    },
+    {
+      "label": "同帧重复通知",
+      "frame": 1,
+      "decision": "等待新观测"
+    },
+    {
+      "label": "图像与姿态未配对",
+      "frame": 2,
+      "decision": "等待新观测"
+    },
+    {
+      "label": "边界失败后出现新帧",
+      "frame": 3,
+      "decision": "复核其余初值"
+    },
+    {
+      "label": "同帧再次到达",
+      "frame": 3,
+      "decision": "等待新观测"
+    },
+    {
+      "label": "目标重新定位",
+      "frame": 4,
+      "decision": "计算候选"
+    },
+    {
+      "label": "发现接触",
+      "frame": 5,
+      "decision": "等待人工复核"
+    },
+    {
+      "label": "观测恢复，仍等待人工复核",
+      "frame": 6,
+      "decision": "等待人工复核"
+    },
+    {
+      "label": "收到取消",
+      "frame": 7,
+      "decision": "停止并锁存"
+    }
+  ],
+  "valid": 400,
+  "same_frame": 400,
+  "terminal_checks": 9
+}

@@ -25,7 +25,7 @@ struct Phase:Equatable {
 
 @MainActor @Observable final class Station {
     let verifying: Bool
-    var inspecting:Bool {verifying && CommandLine.arguments.contains("--ui-review")}
+    var inspecting:Bool {verifying && !CommandLine.arguments.contains("--verify")}
     let camerasView=CameraFeed()
     var lineOffline=LineState()
     var lineHardware=LineState()
@@ -164,7 +164,7 @@ struct Phase:Equatable {
     private var lastBeat=Date()
     private var timer:Timer?
     private var ending=false
-    init(verifying:Bool=CommandLine.arguments.contains("--verify"),store:UserDefaults?=nil) {
+    init(verifying:Bool=true,store:UserDefaults?=nil) {
         self.verifying=verifying
         base=Bundle.main.bundleURL.deletingLastPathComponent().deletingLastPathComponent()
         self.store=verifying ? store : (store ?? .standard)

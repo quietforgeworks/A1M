@@ -108,7 +108,7 @@ import Combine
     }
     func toolbarDefaultItemIdentifiers(_ toolbar:NSToolbar)->[NSToolbarItem.Identifier]{
         if toolbar === prefsBar {return [sectionsID,.flexibleSpace,searchID]}
-        return [.flexibleSpace,viewID,.flexibleSpace,.init("logs"),.init("settings")]
+        return [.flexibleSpace,viewID,.flexibleSpace,.init("diagnostic"),.init("logs"),.init("settings")]
     }
     func toolbarAllowedItemIdentifiers(_ toolbar:NSToolbar)->[NSToolbarItem.Identifier]{toolbarDefaultItemIdentifiers(toolbar)}
     func toolbarSelectableItemIdentifiers(_ toolbar:NSToolbar)->[NSToolbarItem.Identifier]{
@@ -163,6 +163,7 @@ import Combine
             item.action=selector
         }
         switch id.rawValue {
+            case "diagnostic":configure("离线诊断","chart.xyaxis.line",#selector(diagnostic),"诊断与性能对照（⇧⌘D）")
             case "logs":configure("运行日志","doc.text.magnifyingglass",#selector(logs),"显示运行日志（⇧⌘L）")
             case "settings":configure("设置","gearshape",#selector(openSettings),"工作台设置（⌘,）")
             default:return nil
@@ -183,6 +184,15 @@ import Combine
         s.layout=views[index]
     }
     @objc func openSettings(){settings()}
+    @objc func diagnostic(){
+        let file=s.base.appendingPathComponent("离线诊断.html")
+        if !NSWorkspace.shared.open(file) {
+            let alert=NSAlert()
+            alert.messageText="无法打开离线诊断"
+            alert.informativeText="请检查工作台目录下的离线诊断.html 文件。"
+            alert.runModal()
+        }
+    }
     @objc func logs(){s.showLogs()}
     @objc func record(){s.toggleRecorder()}
     @objc func holdPose(){if s.manual {s.send("hold")}}
@@ -237,6 +247,7 @@ import Combine
         item(app,"退出工作台",#selector(NSApplication.terminate(_:)),"q",.command,true)
         let file=group("文件")
         item(file,recordTitle,#selector(record),"r",[.command,.shift])
+        item(file,"离线诊断与性能对照…",#selector(diagnostic),"d",[.command,.shift])
         item(file,"显示运行日志…",#selector(logs),"l",[.command,.shift])
         file.addItem(.separator())
         item(file,"关闭窗口",#selector(NSWindow.performClose(_:)),"w",.command,true)

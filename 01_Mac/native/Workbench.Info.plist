@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plist version="1.0"><dict>
-<key>CFBundleIdentifier</key><string>local.r17a.a1m.workbench</string>
+<key>CFBundleIdentifier</key><string>local.r17a.a1m.offline</string>
 <key>CFBundleExecutable</key><string>R1Workbench</string>
-<key>CFBundleName</key><string>R1-7A 工作台 A1M</string>
+<key>CFBundleName</key><string>R1-7A 工作台 A1M 离线</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleVersion</key><string>10.4.1</string>
 <key>CFBundleShortVersionString</key><string>1.0.0</string>

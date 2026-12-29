@@ -5,7 +5,7 @@ struct WorkbenchController: Hashable, Identifiable {
     var id:String {rawValue}
     var title:String {["robotune":"Robotune rev488","native":"原生笛卡尔"][rawValue] ?? rawValue}
     static let preference = "controllerOnNextConnect"
-    static let store = UserDefaults(suiteName:"local.r17a.a1m.controllers") ?? .standard
+    static let store = UserDefaults(suiteName:"local.r17a.a1m.offline.controllers") ?? .standard
     struct Assembly:Decodable {let defaultController:String;let controllers:[String]}
     static func catalog(in root:URL) -> Assembly {
         guard let data=try? Data(contentsOf:root.appendingPathComponent("controller_assembly.json")),

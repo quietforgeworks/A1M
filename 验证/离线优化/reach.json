@@ -1,0 +1,608 @@
+{
+  "total": 162,
+  "initial": 62,
+  "examined": 100,
+  "extra": 4,
+  "rows": [
+    {
+      "index": 0,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 14.846667
+    },
+    {
+      "index": 1,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.809166
+    },
+    {
+      "index": 2,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.568583
+    },
+    {
+      "index": 3,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.546791
+    },
+    {
+      "index": 4,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.54825
+    },
+    {
+      "index": 5,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.544125
+    },
+    {
+      "index": 6,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.536
+    },
+    {
+      "index": 7,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.546041
+    },
+    {
+      "index": 8,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.546875
+    },
+    {
+      "index": 9,
+      "original": "无可达转场构型",
+      "alternative": "通过原路径检查",
+      "ms": 1.395334
+    },
+    {
+      "index": 10,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.585125
+    },
+    {
+      "index": 11,
+      "original": "无可达转场构型",
+      "alternative": "通过原路径检查",
+      "ms": 1.380167
+    },
+    {
+      "index": 12,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.574667
+    },
+    {
+      "index": 13,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.5505
+    },
+    {
+      "index": 14,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.539875
+    },
+    {
+      "index": 15,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.533834
+    },
+    {
+      "index": 16,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.542583
+    },
+    {
+      "index": 17,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.5535
+    },
+    {
+      "index": 18,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.547833
+    },
+    {
+      "index": 19,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.544708
+    },
+    {
+      "index": 20,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.538042
+    },
+    {
+      "index": 21,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.542292
+    },
+    {
+      "index": 22,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.557167
+    },
+    {
+      "index": 23,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.557625
+    },
+    {
+      "index": 24,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.590917
+    },
+    {
+      "index": 25,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.765208
+    },
+    {
+      "index": 26,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.644041
+    },
+    {
+      "index": 27,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.571875
+    },
+    {
+      "index": 28,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.559
+    },
+    {
+      "index": 29,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.543958
+    },
+    {
+      "index": 30,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.562458
+    },
+    {
+      "index": 31,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.541625
+    },
+    {
+      "index": 32,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.527583
+    },
+    {
+      "index": 33,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.5315
+    },
+    {
+      "index": 34,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.546042
+    },
+    {
+      "index": 35,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.540583
+    },
+    {
+      "index": 36,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.54675
+    },
+    {
+      "index": 37,
+      "original": "无可达转场构型",
+      "alternative": "通过原路径检查",
+      "ms": 1.076833
+    },
+    {
+      "index": 38,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.626291
+    },
+    {
+      "index": 39,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.585625
+    },
+    {
+      "index": 40,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.566125
+    },
+    {
+      "index": 41,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.552417
+    },
+    {
+      "index": 42,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.546084
+    },
+    {
+      "index": 43,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.543417
+    },
+    {
+      "index": 44,
+      "original": "无可达转场构型",
+      "alternative": "通过原路径检查",
+      "ms": 1.010208
+    },
+    {
+      "index": 45,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.577875
+    },
+    {
+      "index": 46,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.573458
+    },
+    {
+      "index": 47,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.574667
+    },
+    {
+      "index": 48,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.563167
+    },
+    {
+      "index": 49,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.553875
+    },
+    {
+      "index": 50,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.575833
+    },
+    {
+      "index": 51,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.534792
+    },
+    {
+      "index": 52,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.571459
+    },
+    {
+      "index": 53,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.541958
+    },
+    {
+      "index": 54,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.545167
+    },
+    {
+      "index": 55,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.550083
+    },
+    {
+      "index": 56,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.552584
+    },
+    {
+      "index": 57,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.568125
+    },
+    {
+      "index": 58,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.611209
+    },
+    {
+      "index": 59,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.563125
+    },
+    {
+      "index": 60,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.558833
+    },
+    {
+      "index": 61,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.544833
+    },
+    {
+      "index": 62,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.546875
+    },
+    {
+      "index": 63,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.56525
+    },
+    {
+      "index": 64,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.553
+    },
+    {
+      "index": 65,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.541459
+    },
+    {
+      "index": 66,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.564292
+    },
+    {
+      "index": 67,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.550875
+    },
+    {
+      "index": 68,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.548542
+    },
+    {
+      "index": 69,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.559959
+    },
+    {
+      "index": 70,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.552875
+    },
+    {
+      "index": 71,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.543708
+    },
+    {
+      "index": 72,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.548083
+    },
+    {
+      "index": 73,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.5475
+    },
+    {
+      "index": 74,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.532292
+    },
+    {
+      "index": 75,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.537167
+    },
+    {
+      "index": 76,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.569333
+    },
+    {
+      "index": 77,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.554708
+    },
+    {
+      "index": 78,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.545
+    },
+    {
+      "index": 79,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.553375
+    },
+    {
+      "index": 80,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.542042
+    },
+    {
+      "index": 81,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.551834
+    },
+    {
+      "index": 82,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.542792
+    },
+    {
+      "index": 83,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.539209
+    },
+    {
+      "index": 84,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.54025
+    },
+    {
+      "index": 85,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.554584
+    },
+    {
+      "index": 86,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.533625
+    },
+    {
+      "index": 87,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.546792
+    },
+    {
+      "index": 88,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.539583
+    },
+    {
+      "index": 89,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.513958
+    },
+    {
+      "index": 90,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.529833
+    },
+    {
+      "index": 91,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.529791
+    },
+    {
+      "index": 92,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.553833
+    },
+    {
+      "index": 93,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.526291
+    },
+    {
+      "index": 94,
+      "original": "转场路径未通过校验",
+      "alternative": "转场路径未通过校验",
+      "ms": 0.722709
+    },
+    {
+      "index": 95,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.560625
+    },
+    {
+      "index": 96,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.557334
+    },
+    {
+      "index": 97,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.528208
+    },
+    {
+      "index": 98,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.534417
+    },
+    {
+      "index": 99,
+      "original": "无可达转场构型",
+      "alternative": "无可达转场构型",
+      "ms": 0.527334
+    }
+  ]
+}

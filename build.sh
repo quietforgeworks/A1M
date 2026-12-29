@@ -1,10 +1,10 @@
 #!/bin/bash
 set -euo pipefail
 cd "$(dirname "$0")"
-app="01_操作台/R1-7A 工作台 A1M.app"
+app="01_操作台/R1-7A 工作台 A1M 离线.app"
 temporary="$(mktemp -d)"
 trap 'rm -rf "$temporary"' EXIT
-stage="$temporary/R1-7A 工作台 A1M.app"
+stage="$temporary/R1-7A 工作台 A1M 离线.app"
 mkdir -p "$stage/Contents/MacOS" "$stage/Contents/Resources/Geometry" .build/swift-cache-a1
 cp -X 01_Mac/legacy_engine/assets/model3d.json 01_Mac/legacy_engine/assets/meshes.bin "$stage/Contents/Resources/Geometry/"
 plutil -lint 01_Mac/native/Workbench.Info.plist

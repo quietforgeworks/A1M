@@ -52,6 +52,9 @@ struct WorkbenchStatus {
             title="恢复参数"
         } else if s.lineBusy {
             title=s.connected ? (s.action=="lineVerify" ? "验收中":"标定中"):"仿真中"
+        } else if s.inspecting {
+            title="离线验证"
+            note="硬件接入已禁用。按 ⇧⌘D 查看日志与性能对照。"
         } else if !s.connected {
             title="未连接"
         } else if s.action=="endGuide" {
@@ -161,7 +164,27 @@ struct Activity:View {
                      Button {bubble.visible=false} label:{Image(systemName:"xmark.circle.fill")}
                          .buttonStyle(.plain).accessibilityLabel("关闭状态详情")
                  }
-                 Text(status.details).textSelection(.enabled).fixedSize(horizontal:false,vertical:true)
+                 if status.alert {
+                     Divider()
+                     Text("当前记录").font(.headline)
+                 }
+                 ScrollView {
+                     Text(status.details).textSelection(.enabled).fixedSize(horizontal:false,vertical:true)
+                         .frame(maxWidth:.infinity,alignment:.leading)
+                 }.frame(maxHeight:210).fixedSize(horizontal:false,vertical:true)
+                 if status.alert || s.inspecting {
+                     Divider()
+                     HStack {
+                         Button("复制详情",systemImage:"doc.on.doc") {
+                             NSPasteboard.general.clearContents()
+                             NSPasteboard.general.setString(status.details,forType:.string)
+                         }
+                         Spacer()
+                         Button("离线诊断",systemImage:"chart.xyaxis.line"){
+                             NSWorkspace.shared.open(s.base.appendingPathComponent("离线诊断.html"))
+                         }
+                     }
+                 }
                  if s.busy && s.phase.progress>0 && s.phase.progress<=1 {ProgressView(value:s.phase.progress)}
              }.padding(16).frame(width:330)
          }
