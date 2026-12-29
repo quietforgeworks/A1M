@@ -1,0 +1,5 @@
+{
+  "replan_wait_ms": 120,
+  "view_wait_ms": 80,
+  "stop_on_replan": false
+}

@@ -1,0 +1,110 @@
+{
+  "motion": [
+    {
+      "title": "动作倍率上限",
+      "low": 0.2,
+      "high": 5.0,
+      "step": 0.1,
+      "unit": "×",
+      "key": "feed_limit",
+      "value": 5.0,
+      "kind": "float"
+    },
+    {
+      "title": "入孔限速",
+      "low": 3.0,
+      "high": 6.0,
+      "step": 0.5,
+      "unit": "mm/s",
+      "key": "insert_limit",
+      "value": 6.0,
+      "kind": "float"
+    }
+  ],
+  "vision": [
+    {
+      "title": "双摄并行识别",
+      "low": 0,
+      "high": 1,
+      "step": 1,
+      "unit": "",
+      "key": "parallel",
+      "value": true,
+      "kind": "bool"
+    },
+    {
+      "title": "腕部连续帧允许偏移",
+      "low": 10.0,
+      "high": 40.0,
+      "step": 1,
+      "unit": "px",
+      "key": "wrist_radius_px",
+      "value": 40.0,
+      "kind": "float"
+    }
+  ],
+  "position": [
+    {
+      "title": "拟合视角上限",
+      "low": 3,
+      "high": 9,
+      "step": 1,
+      "unit": "",
+      "key": "views",
+      "value": 9,
+      "kind": "int"
+    },
+    {
+      "title": "重投影误差上限",
+      "low": 1.0,
+      "high": 4.0,
+      "step": 0.25,
+      "unit": "px",
+      "key": "max_rms_px",
+      "value": 4.0,
+      "kind": "float"
+    },
+    {
+      "title": "光学校正有效期",
+      "low": 50,
+      "high": 150,
+      "step": 5,
+      "unit": "ms",
+      "key": "fresh_ms",
+      "value": 150,
+      "kind": "int"
+    }
+  ],
+  "workflow": [
+    {
+      "title": "重规划等待",
+      "low": 120,
+      "high": 500,
+      "step": 10,
+      "unit": "ms",
+      "key": "replan_wait_ms",
+      "value": 120,
+      "kind": "int"
+    },
+    {
+      "title": "高位重新取景等待",
+      "low": 80,
+      "high": 500,
+      "step": 10,
+      "unit": "ms",
+      "key": "view_wait_ms",
+      "value": 80,
+      "kind": "int"
+    },
+    {
+      "title": "遇到普通重规划请求时停下复核",
+      "low": 0,
+      "high": 1,
+      "step": 1,
+      "unit": "",
+      "key": "stop_on_replan",
+      "value": false,
+      "kind": "bool"
+    }
+  ]
+}

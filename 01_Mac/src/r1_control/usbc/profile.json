@@ -1,0 +1,39 @@
+{
+  "micro_moves": true,
+  "coarse_offset_px": [7.0, 26.0],
+  "face_z_mm": 74.0,
+  "dot_width_mm": 19.5,
+  "dot_length_mm": 33.0,
+  "tip_mm": 150.76,
+  "tip_side_mm": 0.29,
+  "tip_cross_mm": 3.08,
+  "plug_twist_deg": 0.0,
+  "seat_depth_mm": 5.5,
+  "converge_mm": 0.80,
+  "trial_entry_mm": 0.50,
+  "grasp_height_mm": 12,
+  "grasp_open_pct": 33,
+  "grasp_close_pct": 4,
+  "withdraw_mm": 43,
+  "along_mm": 0.55,
+  "across_mm": 0.4,
+  "tilt_deg": 1.6,
+  "alignment_deg": 1.6,
+  "plug_width_mm": 8.25,
+  "plug_thickness_mm": 2.40,
+  "socket_shell_mm": [8.34, 2.56],
+  "plug_chamfer_mm": 0.10,
+  "entrance_reference": {
+    "lip_px": [
+      928.0,
+      506.0
+    ],
+    "center_mm": [
+      150.76,
+      0.29,
+      3.08
+    ]
+  },
+  "release_open_pct": 40,
+  "post_insert_lift_mm": 45
+}
