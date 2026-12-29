@@ -572,6 +572,9 @@ def _untouched(job):
 
 def _reobserve_free(job,face,gap,travel):
     """Use the last verified rim only as the search hint for a new fit."""
+    # A verified exterior observation begins a new alignment episode.
+    # Replanning, cancellation and elapsed time alone never issue this token.
+    job.separation_epoch=getattr(job,'separation_epoch',0)+1
     job.log('precontact_reobserve',gap=gap,travel=travel,attempt=job.precontact_retries)
     after_drift=bool(getattr(job,'recenter_once',False))
     reset_target(job)
@@ -1432,6 +1435,7 @@ def retry_after_contact(job,reason,*,precontact=False):
         if untouched:
             raise RuntimeError('入口复位未完成，保持夹持 · '+str(exc)) from exc
         raise RuntimeError('退离受阻或未到位，停止并保持夹持 · '+str(exc)) from exc
+    job.separation_epoch=getattr(job,'separation_epoch',0)+1
     job.log('reacquire_after_resistance',attempt=job.contact_retries,
             precontact_retries=getattr(job,'precontact_retries',0),withdraw_mm=float((p3-p)@normal))
     reset_target(job)
