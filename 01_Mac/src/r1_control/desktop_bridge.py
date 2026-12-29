@@ -330,7 +330,16 @@ class Desktop:
                     _job_recording(current,d['action'],Path(file.name).stem,event,fields,_view)
                 log(event,**fields)
                 if event=='alignment':
-                    self.last_metric=f"长边 {fields['along']:+.2f}   短边 {fields['across']:+.2f}   轴距 {fields['gap']:.2f} mm"
+                    estimate=getattr(getattr(job,'paired_estimator',None),'last',None)
+                    if (estimate and estimate['state']=='track' and estimate['count']>=3
+                            and not (job.engaged or job.contact_sent or job.hold_for_contact)
+                            and 0<=time.monotonic_ns()-estimate['stamp']<150_000_000):
+                        a,b,gap=estimate["filtered"]
+                        self.last_metric=f"曝光估计  长 {a:+.2f}  短 {b:+.2f}  轴距 {gap:.2f} mm"
+                    else:
+                        self.last_metric=f"长边 {fields['along']:+.2f}   短边 {fields['across']:+.2f}   轴距 {fields['gap']:.2f} mm"
+                elif event=='kalman_rejected' and not job.engaged:
+                    self.last_metric="端面位置突变 · 等待独立观测"
                 elif event=='grip_locked':
                     self.last_pose_note='已锁定夹持位置' + (' · 检出红标' if fields['red_mark'] else '')
                 elif event=='relative_vision' and fields.get('free') and fields.get('gap_mm',99)<15.:
