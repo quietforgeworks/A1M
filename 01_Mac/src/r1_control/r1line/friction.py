@@ -142,8 +142,8 @@ def identify_curve(samples,load):
         old=y-bias
         new=old-prediction
         groups=[test&(v>zero),test&(v< -zero)]
-        errors=lambda x:[float(np.sqrt(np.mean(x[a]**2))) for a in groups]
-        before,after=errors(old),errors(new)
+        before = [float(np.sqrt(np.mean(old[mask]**2))) for mask in groups]
+        after = [float(np.sqrt(np.mean(new[mask]**2))) for mask in groups]
         detail.update(curve=pair,bias_Nm=float(bias),before_Nm=before,after_Nm=after,
                       reason='no_independent_improvement')
         if all(b<.95*a for a,b in zip(before,after)) and min(detail['onsets'])>=3:

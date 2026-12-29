@@ -241,8 +241,8 @@ class Sweep:
                 if key not in fitted:
                     report[key]['result']='双向辨识证据不足'
                     continue
-                def notify(detail,fraction):
-                    self.notify('robotune 自动调参',detail,.47+.28*(j+fraction)/len(active))
+                def notify(detail, fraction, *, index=j):
+                    self.notify('robotune 自动调参',detail,.47+.28*(index+fraction)/len(active))
                 candidate=choose(key,fitted[key],options[i],self.cycle,notify,report[key])
                 if candidate:candidates[key]=candidate
             self.poll()

@@ -105,13 +105,16 @@ def identify(samples,load,friction):
         if min((m&(v>.005)).sum(),(m&(v<-.005)).sum())<30 or test.sum()<40:
             row['reason']='双向样本不足'
             continue
-        def estimate(z):
+        def estimate(z, *, v=v, a=a):
             fp,fn,bp,bn,k,b,rotor=z
             u=np.tanh(v/k)
             return .5*((fp+fn)*u+(fp-fn)*u*u)+np.where(v>=0.,bp,bn)*v+b+rotor*a
         seed=float(np.clip(np.median(abs(y[m])),.01,1.5))
         v0=float(np.clip(np.percentile(abs(v[m]),40),.00015,.045))
-        opt=least_squares(lambda z:(estimate(z)-y)[m],[seed,seed,.01,.01,v0,0.,0.],
+        def residual(z, *, model=estimate, samples=y, mask=m):
+            return (model(z) - samples)[mask]
+
+        opt=least_squares(residual,[seed,seed,.01,.01,v0,0.,0.],
             bounds=([0.,0.,0.,0.,.00005,-1.,0.],[2.,2.,3.,3.,.2,1.,.2]),
             loss='soft_l1',f_scale=.01,x_scale='jac',max_nfev=85)
         fp,fn,bp,bn,width,b0,rotor=map(float,opt.x)

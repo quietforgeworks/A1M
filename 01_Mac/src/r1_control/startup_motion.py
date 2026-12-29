@@ -102,7 +102,7 @@ def _check(v,opening,*,fold,launch):
                 i=max(i+1,int(np.searchsorted(lengths,lengths[i]+d-limit-.001)))
         if not np.isfinite(values).all():raise ValueError('启动路径几何计算无效')
         if np.min(values)>limit:continue
-        def conflict():
+        def conflict(*, c=c, key=key):
             if c>=n:raise ValueError('启动路径靠近'+key[0]+'，保持静止')
             raise ValueError(f'启动路径无法确认部件 {key[0]}、{key[1]} 可分离，保持静止')
         # During SDK recovery, a close pair that is already disjoint

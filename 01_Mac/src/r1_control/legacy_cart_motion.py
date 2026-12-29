@@ -1,5 +1,6 @@
 """Binding of the original observation/grasp workflow to native TCP goals."""
 import os
+from dataclasses import dataclass
 import time
 from collections import deque
 import numpy as np
@@ -21,6 +22,15 @@ BATTERY_READY_DEG = np.array([54.14279277,56.68328763,14.31706938,55.12541539,
                               .56035272,-21.77468805,.46982539])
 READY_PHASES = ("ready_raise", "ready_transit")
 BATTERY_PARK_TOLERANCE = arrival.Tolerance(40.,12.)
+
+
+@dataclass
+class _LegTarget:
+    """State and arrival callbacks share only their own leg's trimmed reference."""
+    value: np.ndarray
+
+    def current(self):
+        return self.value
 
 
 class CartesianMotion(Motion):
@@ -293,7 +303,8 @@ class CartesianMotion(Motion):
             self.poll()
             if sweep_opening is not None:
                 progress=np.linspace(0.,1.,len(trace))
-                checked_curve=lambda u:np.array([np.interp(u,progress,v) for v in trace.T])
+                def checked_curve(u, *, grid=progress, points=trace):
+                    return np.array([np.interp(u, grid, v) for v in points.T])
                 for width in np.linspace(*sweep_opening,5):
                     self.poll()
                     try:
@@ -650,7 +661,7 @@ class CartesianMotion(Motion):
                 ready=None
                 if battery_pick and k==len(legs):
                     position_mm=self._view_tolerance().position_mm
-                    ready=lambda q:battery_pick_ready(task,q,position_mm)
+                    ready=lambda q, *, mm=position_mm: battery_pick_ready(task,q,mm)
                 self._verify_live_leg(
                     ref,target,qdeg(p),cmddeg(p),rate,speed,deadline,validate_from_live,ready=ready,
                 )
@@ -659,9 +670,8 @@ class CartesianMotion(Motion):
                         "实时起点与路径预测分离，未下发")
             if check:check(p["gripper"])
             trim_request=getattr(self,"paper_descent_trim",None) if route is not None else None
-            active_ref=ref
-            def state():
-                nonlocal active_ref
+            current_target = _LegTarget(ref)
+            def state(*, route=route, trim_request=trim_request, target=current_target):
                 b=self.state(moving=True,tracking=quality.maxerr)
                 j=b["gripper"]
                 require(j["active"]==initial_jaw["active"] and abs(j["goal_opening"]-initial_jaw["goal_opening"])<.002,
@@ -683,7 +693,7 @@ class CartesianMotion(Motion):
                     require(position[2]-load.grip[2]>min_height,
                             f"转运抬升量 {position[2]-load.grip[2]:.1f} mm，距桶心 {np.linalg.norm(position[:2]-load.box['center']):.1f} mm，保持夹持")
                 if trim_request is not None and self._trim_paper_descent(route,b,trim_request,validate_from_live):
-                    active_ref=np.degrees(route.goal)
+                    target.value=np.degrees(route.goal)
                 return b
             tolerance=self._view_tolerance(
                 phase=None if k<len(legs) and label in ("return","return_empty") else label,reference=ref)
@@ -703,11 +713,11 @@ class CartesianMotion(Motion):
                               continuous=route is not None, planning_s=planning_seconds, frame_s=frame_seconds,
                               before_dispatch_s=time.monotonic() - phase_started)
                 lift_watch=label=="test_lift" and load is not None
+                start_z, lift_rows = None, []
                 if lift_watch:
                     start_z=getattr(self,"trial_origin_z",None)
                     if start_z is None:start_z=float(load.pose(qdeg(p))[0][2])
-                    lift_rows=[]
-                def observe(r):
+                def observe(r, *, lift_watch=lift_watch, start_z=start_z, lift_rows=lift_rows, leg=k):
                     if lift_watch:
                         gain=float(load.pose(np.asarray(r["measured_deg"]))[0][2])-start_z
                         r["lift_mm"]=gain
@@ -715,11 +725,14 @@ class CartesianMotion(Motion):
                         if callable(getattr(self,"notify",None)):
                             self.notify(label,"单次抬升 100 mm" if load.kind=="battery" else "试提并确认随动",f"夹爪估算抬升 {gain:.1f} mm")
 
-                    self.log.note("cartesian_progress",phase=label,leg=k,**r)
+                    self.log.note("cartesian_progress",phase=label,leg=leg,**r)
                     if label=="approach" and callable(getattr(self,"notify",None)):
                         self.notify(label,"接近目标上方",f"{r['elapsed_s']:.1f} 秒 · 剩余 {r['position_mm']:.1f} mm / {r['rotation_deg']:.1f}° · 到位 {r['settled_samples']}/3")
-                def lift_ready(q):
-                    return not lift_watch or load.kind!="battery" or (load.pose(q)[0][2]-start_z>8. and abs(load.pose(q)[0][2]-start_z-100.)<=tolerance.position_mm)
+                def lift_ready(q, *, lift_watch=lift_watch, start_z=start_z, tolerance=tolerance):
+                    if not lift_watch or load.kind != "battery":
+                        return True
+                    rise = load.pose(q)[0][2] - start_z
+                    return rise > 8. and abs(rise - 100.) <= tolerance.position_mm
                 try:
                     region_options={}
                     if k==len(legs):
@@ -730,7 +743,7 @@ class CartesianMotion(Motion):
                         if battery_drop:
                             region_options["region"]=lambda q:battery_drop_ready(load,q)
                         elif battery_pick:
-                            region_options.update(region=lambda q:battery_pick_ready(task,q,tolerance.position_mm),
+                            region_options.update(region=lambda q, *, tolerance=tolerance: battery_pick_ready(task,q,tolerance.position_mm),
                                                   region_name="pickup_region",
                                                   region_failure="下探停稳点未进入夹取区")
                     def wait_snapshot(previous):
@@ -741,7 +754,7 @@ class CartesianMotion(Motion):
                               since=begin,poll=self.poll,timeout=motion_deadline,tolerance=tolerance,report=error,
                               wait_feedback=wait_snapshot if paper else None,
                               replan_paced_stall=paper and route is not None,
-                              live_goal=(lambda:active_ref) if trim_request is not None else None,
+                              live_goal=current_target.current if trim_request is not None else None,
                               **region_options)
                 except SettledMiss:
                     raise
