@@ -1408,18 +1408,22 @@ def retry_after_contact(job,reason,*,precontact=False):
                     and moved-shift@normal>=.55 and np.linalg.norm(here-p-normal*moved)<.85):continue
                 # Only a confirmed, still-unentered, independently unloaded
                 # tip may return to a guarded lift. No pressure replay.
-                if (visual_retry and (height<=2.4 or float((job.arm.commanded_tip()-current)@normal)<=2.4)
-                    and (not untouched or height<=1.2 or getattr(job,'rest_retry',False)
-                        or np.linalg.norm(here-p-normal*moved)>.85)):
+                # The paired observations above already require height > 1.2.
+                near_rim = height <= 2.4
+                check_lateral = visual_retry and (
+                    near_rim or float((job.arm.commanded_tip() - current) @ normal) <= 2.4
+                )
+                if (near_rim or check_lateral) and (not untouched or getattr(job,'rest_retry',False)):
                     continue
-                if height<=2.4 and (not untouched or getattr(job,'rest_retry',False)):continue
+                if check_lateral and np.linalg.norm(here-p-normal*moved) > .85:
+                    continue
                 try:
                     monitor=StrokeMonitor(job.effort,-normal,job.cfg,time.monotonic())
                     monitor.stationary_bias()
                 except Blocked:
                     continue
                 job.arm.poll()
-                job.rest_retry=height<=2.4
+                job.rest_retry=near_rim
                 job.recenter_once=True
                 job.cfg['_slow_entry']=True
                 job.log('withdraw_at_rest',gap=height,travel=moved,reason=str(exc))
