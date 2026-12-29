@@ -8,7 +8,6 @@ from __future__ import annotations
 from copy import copy
 from collections import deque
 from dataclasses import dataclass,replace
-import math
 import numpy as np
 from .alignment import axes
 from .geometry_usb import delta,edge_target,project

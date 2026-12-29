@@ -1,5 +1,4 @@
 """An operator-configured HTTP JPEG camera shared by Studio and MCP."""
-import os
 import time
 from urllib.parse import urlsplit
 import httpx

@@ -10,7 +10,7 @@ from dataclasses import dataclass
 import cv2 as cv
 import numpy as np
 import wrist
-from .geometry_usb import Target,project,camera,delta,edge_target
+from .geometry_usb import Target,project,camera,delta
 from .alignment import axes
 from .plane import unit_normal
 from .rim_model import measured_corners,RimTracker

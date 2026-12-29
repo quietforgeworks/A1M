@@ -1,8 +1,8 @@
 """Offline visual measurement on 10:11:56 and 10:15:25. Never imports the desktop or motor driver."""
-import cv2 as cv,numpy as np,csv,json,time
+import cv2 as cv,numpy as np,csv,json
 from pathlib import Path
-from .vision import detect,global_face,Face
-from .geometry_usb import Target,profile,edge_target,grip_sample
+from .vision import detect,global_face
+from .geometry_usb import profile,edge_target,grip_sample
 from .alignment import errors
 from .geometry_usb import tip_pose
 from .outlines import plug,green
@@ -12,7 +12,7 @@ def run(prefix):
     def path(k):return str(base/'.build'/(prefix+'_'+k))
     v=cv.VideoCapture(path('腕部.mp4'));w=cv.VideoCapture(path('全局.mp4'))
     a=[r for r in map(json.loads,open(path('状态与动作.jsonl'))) if 'feedback' in r]
-    cfg=profile();last=0;prior=None
+    cfg=profile();last=0
     special={0,30,275,455,715,860,1300,1375,1380,1390,1410,1440,1535,2150} if prefix=='1013' else {260,650,910,1300,1820,1950,2340,2470,2730,2860,3120,3770}
     with (base/(prefix+'_复核.csv')).open('w') as out:
         writer=csv.writer(out)

@@ -5,7 +5,6 @@ has finished or been cancelled. Never feed these records back to a motor.
 """
 import json
 import os
-import time
 from dataclasses import asdict, is_dataclass
 from datetime import datetime
 from tempfile import NamedTemporaryFile

@@ -4,7 +4,6 @@ from pathlib import Path
 import json,csv
 import numpy as np
 import cv2 as cv
-from .vision import global_face
 from .tracking import Tracker
 
 def run():

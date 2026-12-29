@@ -1020,7 +1020,6 @@ class LiveMarker:
                 arrived=False
                 continue
             current=grip(self.angles(view.state))
-            gripper=view.state["gripper"]
             measured_z=1000.*view.state["tcp"]["xyz_m"][2]
             height_delta=measured_z-step.tcp_z_mm if taught else current[2]-goal[2]
             height_error=abs(height_delta)

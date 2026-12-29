@@ -6,10 +6,8 @@ point is an insertion, engagement or release observation.
 """
 from dataclasses import dataclass,replace
 import math
-import time
 import numpy as np
 from .alignment import axes
-from .geometry_usb import delta,profile
 from .shell_model import _local
 
 @dataclass(frozen=True)

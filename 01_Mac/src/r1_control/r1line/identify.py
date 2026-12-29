@@ -2,7 +2,7 @@
 No OBS camera offsets in gravity dynamics. Unitree data: UNITREE_LICENSE.txt.
 """
 import numpy as np
-from .core import vec, BASE, AX, K, KK, XYZ, TOOL, OFFSET, norm, Tune
+from .core import vec, BASE, AX, K, KK, XYZ, norm
 from dataclasses import replace
 
 MASSES=np.array([.89452,.74773,.71845,.85572,.59294,.391,.1048])

@@ -85,7 +85,6 @@ def _read_state(operator,cancelled,*,rest=False,retain_grip=False):
     return state,q,stamps,quiet
 
 def _clear(path,opening,*,departure=False,vertical=False,validated=False):
-    import clearance as cl
     from wrist_envelope import enabled
     if not enabled():raise ValueError('腕部附件模型不可用')
     if departure:

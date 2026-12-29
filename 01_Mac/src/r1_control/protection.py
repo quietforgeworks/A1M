@@ -1,5 +1,5 @@
 from pathlib import Path
-import json,math
+import json
 from . import panel_files
 
 ARM_SPEED_LIMIT_RAD_S=1.5

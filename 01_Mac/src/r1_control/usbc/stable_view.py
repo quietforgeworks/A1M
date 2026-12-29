@@ -1,6 +1,6 @@
 """Single owner for a high, non-contact view of a confirmed charger."""
 from collections import deque
-import math,time
+import time
 import numpy as np
 from .scene_transfer import _point
 from .scene_guidance import coarse_world,SceneHint,guided_views

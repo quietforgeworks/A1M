@@ -3,7 +3,6 @@
 Transient missing evidence never becomes permission to press, to release or
 to withdraw. A failed planner call is distinct from verified lack of travel.
 """
-import time
 
 class AwaitObservation(RuntimeError):
     """Raised before withdrawal, never after a retreat has been dispatched."""

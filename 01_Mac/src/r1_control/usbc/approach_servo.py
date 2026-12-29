@@ -9,7 +9,7 @@ from ..rev123 import DT,geometry_core
 from ..rev123_path import peaks,transform
 from .geometry_usb import tip_pose
 from .alignment import axes
-from .cartesian import tool_frame,Replan,Unreachable
+from .cartesian import tool_frame,Replan
 from .insertion_guard import StrokeMonitor,Blocked,retreat_visible,_stationary,trim_request
 from .path_safety import verify_usb_trace
 from .seating import SeatHistory

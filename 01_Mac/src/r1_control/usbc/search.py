@@ -1,7 +1,7 @@
 """Aim the wrist camera at the coarse target and sweep both image axes."""
 import numpy as np
 from scipy.spatial.transform import Rotation
-from .geometry_usb import orientation,yaw
+from .geometry_usb import orientation
 
 # First crossings are shallow. Sweep in both directions and include upper
 # and lower rows. Coordinates are camera-frame turn angles, in degrees.

@@ -1,7 +1,7 @@
 """Attended local AI lease, one bounded goal per fresh observation."""
 from __future__ import annotations
 
-import argparse,base64, contextlib,json,math,os,secrets,signal,socketserver,sys,tempfile,time
+import argparse,base64, json,math,os,secrets,signal,socketserver,sys,tempfile,time
 from dataclasses import dataclass
 from pathlib import Path
 from threading import Event, Lock, RLock, Thread

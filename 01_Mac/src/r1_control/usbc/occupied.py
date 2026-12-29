@@ -39,7 +39,6 @@ def _additional_marks(gray,measured):
 def rectangles(dots):
     """Enumerate four distinct observed marks. No invented corner authorises a grasp."""
     if len(dots)<4:return
-    n=len(dots)
     visited=set()
     for i,a in enumerate(dots):
         vec=dots-a

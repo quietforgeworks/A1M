@@ -8,7 +8,6 @@ Lengths and estimates use mm. Features use the original HJ 1920x1080 view.
 from __future__ import annotations
 
 from collections import deque
-import math
 import cv2 as cv
 import numpy as np
 

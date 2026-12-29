@@ -170,7 +170,7 @@ def lifted_route(spec,q,command,pre,R,hover,cfg,cap,poll):
     No movement is dispatched while computing or validating these samples.
     """
     from scipy.interpolate import make_interp_spline
-    from .cartesian import tool_frame,Unreachable
+    from .cartesian import tool_frame
     from ..rev123_path import RobotunePath,DT
     core=geometry_core()
     tool=tool_frame(cfg)

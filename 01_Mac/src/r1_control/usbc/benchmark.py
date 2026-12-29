@@ -1,6 +1,6 @@
 import cv2 as cv,numpy as np,csv,time,itertools
 from .synthetic import render
-from .vision import detect,global_face,Face
+from .vision import detect,global_face
 cv.setNumThreads(1)
 out=[]
 for i,(view,az,tilt,light,oc) in enumerate(itertools.product(['wrist','scene'],range(0,360,15),[0,25,50],[.45,1.,1.45],['clear','edge','tip','full','empty'])):

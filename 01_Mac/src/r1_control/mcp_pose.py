@@ -1,5 +1,4 @@
 """Read-only pose proposals. No controller handle or motion commands."""
-from types import SimpleNamespace
 import base64
 import cv2 as cv
 import numpy as np

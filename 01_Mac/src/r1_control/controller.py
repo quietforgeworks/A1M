@@ -15,9 +15,9 @@ import numpy as np
 import pinocchio as pin
 
 from .bus import ArmBus, BusSnapshot, MockBus, MotorCommand, NativeBus
-from .cartesian_control import CartesianControl, pace_cartesian_axes, apply_cartesian_friction
+from .cartesian_control import CartesianControl, pace_cartesian_axes as pace_cartesian_axes
 from .config import ArmConfig
-from .kinematics import ArmKinematics, FKResult, gripper_frame_rotation
+from .kinematics import ArmKinematics, FKResult
 
 
 def stream_delta(delta, command, previous_target, older=None):

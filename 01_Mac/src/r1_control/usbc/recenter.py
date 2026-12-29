@@ -4,7 +4,7 @@ import math
 import numpy as np
 from scipy.spatial.transform import Rotation
 import wrist
-from .geometry_usb import camera,tip_pose,tool_offset,top
+from .geometry_usb import camera,tip_pose,tool_offset
 from .cartesian import Unreachable
 
 def direction(center,shape):

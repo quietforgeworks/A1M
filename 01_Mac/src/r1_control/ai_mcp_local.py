@@ -1,5 +1,5 @@
 """Local stdio MCP tools; only a privately granted Mac session can actuate."""
-import argparse,base64,json,os,socket,stat,sys
+import argparse,base64,json,os,socket,stat
 from pathlib import Path
 from mcp.server.mcpserver import Image,MCPServer
 from mcp.types import TextContent

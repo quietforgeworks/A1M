@@ -6,7 +6,7 @@ import numpy as np
 from hardware import temperatures,CameraFault,healthy, FeedbackError,StopRequest, stamps
 from drive import require,qdeg,cmddeg,diff
 from motion import DelayedFeedback,Motion,NoArrival,Progress,timing_points,wait_motion_feedback
-from phase_rules import LOADED,CONTACT
+from phase_rules import LOADED
 from . import arrival
 from .live_bin import MovingRim
 from .protection import PAPER_JAW_OPENING, limits as user_limits
@@ -450,7 +450,6 @@ class CartesianMotion(Motion):
             self.poll()
             pair=self.cam.pair_now()
         if pair is None:
-            from hardware import temperatures,CameraFault
             raise CameraFault("等待新鲜全局图像，本段未继续")
         return pair
 

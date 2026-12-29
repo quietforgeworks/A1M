@@ -1,7 +1,6 @@
 """Independent local joint identification and hold-out scoring in SI units.
 Untuned axes never inherit friction values from a different motor.
 """
-import math
 import numpy as np
 from scipy.optimize import least_squares
 

@@ -1,7 +1,6 @@
 """Only classify breaks occurring before the tip reaches the workpiece.
 This module never sends a path or bypasses a force or freshness interlock.
 """
-import math
 import numpy as np
 from .slip import Slip,_metric
 from .alignment import axes
