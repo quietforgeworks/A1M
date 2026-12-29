@@ -19,6 +19,8 @@ def reacquire(job,goal,free):
         if job.effort.error or not loaded(state['gripper']):
             raise PullFault('夹持反馈不足，保持当前位置')
         if job.monitor is not None:job.monitor.check(time.monotonic())
+        guard=getattr(job,'flow_watch',None)
+        if guard is not None:guard.check(job)
         shot=job.tr.next_after(job.d.cam,stamp)
         if (not shot or not shot.live() or shot.cam is not job.d.cam or
                 not stamp<shot.wrist.ns<=time.monotonic_ns()):
