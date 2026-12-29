@@ -31,7 +31,7 @@ def digests(pins):
         h = hashlib.sha256()
         folder = reg.location(name, v)
         for file in sorted(folder.rglob("*")):
-            if file.is_file() and file.suffix in (".py", ".json"):
+            if file.is_file() and file.suffix in (".py", ".json", ".cpp", ".dylib", ".sh"):
                 h.update(str(file.relative_to(folder)).encode())
                 h.update(file.read_bytes())
         h.update((reg.PINS.parent / (name + ".json")).read_bytes())
