@@ -1,10 +1,10 @@
 #!/bin/bash
 set -euo pipefail
 cd "$(dirname "$0")"
-app="01_操作台/R1-7A 工作台 A1M 离线.app"
+app="01_操作台/R1-7A 工作台 A1M.app"
 temporary="$(mktemp -d)"
 trap 'rm -rf "$temporary"' EXIT
-stage="$temporary/R1-7A 工作台 A1M 离线.app"
+stage="$temporary/R1-7A 工作台 A1M.app"
 mkdir -p "$stage/Contents/MacOS" "$stage/Contents/Resources/Geometry" .build/swift-cache-a1
 cp -X 01_Mac/legacy_engine/assets/model3d.json 01_Mac/legacy_engine/assets/meshes.bin "$stage/Contents/Resources/Geometry/"
 plutil -lint 01_Mac/native/Workbench.Info.plist
@@ -16,7 +16,7 @@ clang++ -std=c++17 -O3 -target arm64-apple-macosx15.0 -c ui/ModelRenderer.cpp -o
 swiftc -O -whole-module-optimization -target arm64-apple-macosx15.0 -swift-version 5 -module-cache-path "$PWD/.build/swift-cache-a1" -parse-as-library \
   "$temporary/model.o" -Xlinker -lc++ ui/ModelRenderer.swift ui/Main.swift ui/Station.swift ui/CameraFeed.swift ui/Preferences.swift ui/ExitFlow.swift \
   ui/WindowCommands.swift ui/Desktop.swift ui/Inspector.swift ui/Monitor.swift ui/Surfaces.swift \
-  ui/CameraSources.swift ui/ModuleEditor.swift ui/SettingsView.swift ui/SelfCheck.swift ui/ControllerSwitcher.swift ui/ModelViewpoint.swift \
+  ui/FieldCheck.swift ui/CameraSources.swift ui/ModuleEditor.swift ui/SettingsView.swift ui/SelfCheck.swift ui/ControllerSwitcher.swift ui/ModelViewpoint.swift \
   ui/LineState.swift ui/LineWorkspace.swift ui/LineCheck.swift ui/CameraCalibration.swift \
   ui/CameraCalibrationCheck.swift -o "$stage/Contents/MacOS/R1Workbench"
 codesign --force --sign - "$stage"

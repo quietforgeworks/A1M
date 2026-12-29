@@ -24,6 +24,9 @@ struct Phase:Equatable {
 }
 
 @MainActor @Observable final class Station {
+    nonisolated static func checksOnly(_ args:[String], _ env:[String:String]) -> Bool {
+        env["R1_SIM_ONLY"]=="1" || args.contains("--verify") || args.contains("--ui-review") || args.contains("--no-device-check")
+    }
     let verifying: Bool
     var inspecting:Bool {verifying && !CommandLine.arguments.contains("--verify")}
     let camerasView=CameraFeed()
@@ -77,6 +80,16 @@ struct Phase:Equatable {
     var sim=false
     var cameras=false
     var cameraGeometryReady=true
+    var portDetected=false
+    var portPath=""
+    var nativeAvailable=false
+    var camerasFresh=false
+    var fieldReason="等待实机状态"
+    var cameraReason="等待双摄"
+    var hasFieldReport=false
+    var showFieldCheck=false
+    var effectiveSpeed:Double?
+    var effectiveCap:Double?
     var ai=false
     var pendingAI=false
     var blocked=false
@@ -154,8 +167,25 @@ struct Phase:Equatable {
     var canEnable:Bool {enableReason==nil}
     var canManual:Bool {healthy && ["auto","standby","paused"].contains(owner) && !guiding && !pendingAI && !ai}
     var canRecover:Bool {online && connected && fresh && recoverable && !busy && !finishing}
+    var usbReason:String {
+        if !online {return "等待后台"}
+        if verifying {return "自检模式，设备控制已禁用"}
+        if sim {return "模拟状态不能启动实机任务"}
+        if !hasFieldReport {return "等待实机状态"}
+        if !fieldReason.isEmpty {return fieldReason}
+        if !fresh || feedback?.mode != "cartesian" {return "等待实测保持状态"}
+        if activeController==nil {return "等待控制器确认"}
+        if blocked || stopUnconfirmed || !holdReview.isEmpty {return "请先确认停稳与保持状态"}
+        if !calibrationOK || repairRequired {return "请先核对控制参数与保护设置"}
+        if jawPending || jawSpeed<=0 {return "请核对夹爪速度"}
+        if busy || finishing {return "当前任务未结束"}
+        return ""
+    }
     func canRun(_ key:String)->Bool {
-        cameraGeometryReady && manual && calibrationOK && jawSpeed>0 && !jawPending && cameras && (nextAction != "usbInsert" || key=="usbInsert")
+        let ready=verifying ? (!hasFieldReport || (nativeAvailable && camerasFresh && fieldReason.isEmpty)) : (nativeAvailable && camerasFresh && usbReason.isEmpty)
+        return ready && !sim && !stopUnconfirmed && cameraGeometryReady && manual &&
+            feedback?.mode=="cartesian" && feedback?.active==false && feedback?.blocked==false &&
+            calibrationOK && jawSpeed>0 && !jawPending && cameras && (nextAction != "usbInsert" || key=="usbInsert")
     }
 
     private var proc:Process?
@@ -164,7 +194,7 @@ struct Phase:Equatable {
     private var lastBeat=Date()
     private var timer:Timer?
     private var ending=false
-    init(verifying:Bool=true,store:UserDefaults?=nil) {
+    init(verifying:Bool=Station.checksOnly(CommandLine.arguments, ProcessInfo.processInfo.environment),store:UserDefaults?=nil) {
         self.verifying=verifying
         base=Bundle.main.bundleURL.deletingLastPathComponent().deletingLastPathComponent()
         self.store=verifying ? store : (store ?? .standard)
@@ -368,6 +398,19 @@ struct Phase:Equatable {
         owner=v["owner"] as? String ?? ""
         cameras=v["cameras"] as? Bool ?? false
         if let ready=v["cameraGeometryReady"] as? Bool {cameraGeometryReady=ready}
+        if let check=v["field"] as? [String:Any] {
+            hasFieldReport=true
+            nativeAvailable=check["native"] as? Bool == true
+            portDetected=check["present"] as? Bool == true
+            portPath=check["port"] as? String ?? ""
+            camerasFresh=check["freshPair"] as? Bool == true
+            fieldReason=check["reason"] as? String ?? "设备状态不完整"
+            cameraReason=check["cameraReason"] as? String ?? "等待双摄"
+            effectiveSpeed=check["feedLimit"] as? Double
+            effectiveCap=check["insertLimit"] as? Double
+        } else if !verifying {
+            hasFieldReport=false;camerasFresh=false;fieldReason="等待实机状态"
+        }
         foldedStart=v["foldedStart"] as? Bool==true
         pendingAI=v["pendingAI"] as? Bool ?? false
         ai=v["ai"] as? Bool ?? false
@@ -406,6 +449,7 @@ struct Phase:Equatable {
     }
     @discardableResult func send(_ key:String,_ extra:[String:Any]=[:])->Bool {
         guard !verifying,online else{return false}
+        if ["usbGrasp","usbInsert","usbRemove"].contains(key) && (!canRun(key) || extra["fieldConfirmed"] as? Bool != true) {return false}
         let sideChannel=["stop","lineStop","cameraStop","recordStart","recordStop","jawSpeed","previewOptions","shadowPreview"].contains(key)
         guard !busy || sideChannel else{return false}
         guard !finishing || ["stop","lineStop","cameraStop","endGuide","disconnect","stowDisconnect","recordStop"].contains(key) else{return false}

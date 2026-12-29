@@ -6,7 +6,7 @@ import cv2 as cv
 import numpy as np
 from . import auto_pick_native as auto,arrival
 from .ai_supervisor import DirectAISession, serve_one, DIRECT_POINTER
-from . import protection
+from . import protection, field
 from .line_actions import LineActions, ACTIONS as LINE_ACTIONS
 from . import camera_actions
 from .operator_native import Operator,ArrivalTimeout
@@ -96,7 +96,7 @@ class Desktop:
         self.preview_pair=None
         self.last_pose_note=''
         self.display_effort=None
-        self.selected_controller='robotune'
+        self.selected_controller='native'
         self.last_processing_ms=0.
         self.next_action=""
         self.last_metric=""
@@ -303,12 +303,15 @@ class Desktop:
             raise RuntimeError("高位已夹住线头，下一步为重新插入")
         if self.sim or not self.arm or self.block or self.kind!="manual" or not self.cam:
             raise RuntimeError("请先连接机械臂并使能")
-        self.op.usable()
+        admission=field.admit(self,cfg,d)
+        return self._run_usb(d,admission)
+
+    def _run_usb(self,d,admission):
+        from .usbc.estimation import options as filter_options
         speed,options=drivers.request(self.control_session,*self.modules.request(d))
         self.reset_display_target()
         self.last_metric=""
         self.last_pose_note=""
-        self.next_action=""
         directory=logs/"usbc"
         directory.mkdir(parents=True,exist_ok=True)
         with (directory/(datetime.now().strftime("%Y%m%d_%H%M%S_%f")+".jsonl")).open("w") as file:
@@ -368,7 +371,7 @@ class Desktop:
             job.log=job.arm.log=record_job
             job.log_view=lambda event,shot,**fields:record_job(event,_view=shot,**fields)
             job.confirm_grip=d['action']=='usbInsert' and d.get('confirmGrip') is True
-            job.log("run",build="A1M",driver_profile=asdict(self.control_session),component_versions=dict(VERSIONS),modules=asdict(self.modules.settings),version=VERSION,controller=self.arm.config.cartesian_backend,
+            job.log("run",build="A1M",hardware=admission,filters=asdict(filter_options()),driver_profile=asdict(self.control_session),component_versions=dict(VERSIONS),modules=asdict(self.modules.settings),version=VERSION,controller=self.arm.config.cartesian_backend,
                     params_sha256=SHA if self.arm._rt is not None else None,action=d['action'],
                     feed=speed,rate_hz=self.arm.config.rate_hz,force_percent=100,options=snapshot,
                     single_stroke=job.single_stroke)
@@ -378,7 +381,15 @@ class Desktop:
                 with EffortTrace(self.arm,file.name,lambda:recordings.current) as trace:
                     job.effort=trace
                     self.display_effort=trace
-                    try:job.run()
+                    try:
+                        phase("usb","核对实机同步","等待本次任务的双摄、七轴和夹爪反馈",.01)
+                        paired=field.paired_start(self,trace)
+                        current=field.admit(self,cfg,d)
+                        job.log('hardware_ready',**paired,sequence=current["sequence"])
+                        if self.cancel.is_set() or self.stop.is_set():raise hw.StopRequest("已取消本轮")
+                        if self.lines.live is not None:self.lines.live.arm_run()
+                        self.next_action=""
+                        job.run()
                     finally:self.display_effort=None
                 if d["action"]=="usbInsert":
                     self.last_plug_geometry={k:job.cfg[k] for k in ("tip_mm","tip_side_mm","tip_cross_mm")}
@@ -401,6 +412,8 @@ class Desktop:
             try:
                 revision=self.revision
                 arm=self.arm
+                s=None
+                feedback_now=None
                 meta=dict(heartbeat=True,revision=revision,cameras=self.cam is not None,sim=self.sim,initialized=self.init,ai=self.ai,owner=self.kind,blocked=self.block,holdReview=self.hold_review,recoverable=bool(self.op and (self.op.retry_manual or self.hold_review) and self.kind=="manual" and arm and not arm._stop_unconfirmed))
                 op=self.op
                 meta.update(cameraGeometryReady=self.rig.legacy,nextAction=self.next_action,tipFeedback=self.last_metric,axisNote=self.last_pose_note,
@@ -428,6 +441,7 @@ class Desktop:
                             grip=g.get('opening'),gripActive=g.get('active',False),gripTemp=g.get('temp_c'),gripTorque=g.get('tau_nm'),tick=s['tick_ms'],feedback=[x['mode'] for x in j],
                             feedbackFresh=not s['stale_channels'] and not s.get("stop_unconfirmed") and all(0<=feedback_now-x['stamp_ns']<=120000000 for x in j))
                         meta['tcp']=[1000*v for v in s["tcp"]["xyz_m"]]+s["tcp"]["rpy_deg"]
+                meta['field']=field.report(self,cfg,s,feedback_now)
                 values=meta.get("feedback",{}).get("q")
                 if values is not None and meta["feedback"]["mode"]=="idle":
                     from .startup_motion import folded
@@ -466,6 +480,8 @@ class Desktop:
             raise RuntimeError("当前已有控制会话")
         if not sim:
             if os.getenv('R1_SIM_ONLY')=='1' or not auto.is_native_available():raise RuntimeError("原生驱动不可用")
+            if not field.port_present(cfg.port):
+                raise RuntimeError("未检测到机械臂串口 "+str(cfg.port)+"，请核对连接，未连接其他设备。")
             try:self.owner.acquire()
             except RuntimeError as exc:
                 from .bus.native import lock_owner
@@ -473,24 +489,28 @@ class Desktop:
         try:
             active=protection.configured_arm(cfg)
             active,self.control_session=drivers.bind(self.selected_controller,active)
-            arm=drivers.construct(self.control_session,active,ArmController,mock=sim)
-            arm.fault_log=logs/"serial-faults.jsonl" if not sim else None
-            if not sim:self.start_cameras()
+            arm=drivers.construct(self.control_session,active,ArmController,mock=False)
+            if arm.mock or arm._bus_factory is not field.NativeBus:
+                raise RuntimeError("控制器未绑定本机原生总线")
+            arm.fault_log=logs/"serial-faults.jsonl"
+            self.start_cameras()
             arm.connect()
             try:
                 self.lines.attach(arm,self.cancel.is_set)
+                with self.switch:
+                    arm.set_gripper_speed(protection.read_jaw_speed(cfg.gripper)[1])
+                    op=Operator(arm)
+                    self.sim=False;self.arm=arm;self.op=op
             except BaseException:
-                arm.disconnect(graceful=False)
+                try:arm.disconnect(graceful=False)
+                finally:self.lines.detach()
                 raise
-            with self.switch:
-                arm.set_gripper_speed(protection.read_jaw_speed(cfg.gripper)[1])
-                self.sim=sim;self.arm=arm;self.op=Operator(arm)
             self.init=False;self.block=False
             self.next_action=self.last_metric=""
             self.last_plug_geometry=None
             self.reset_display_target()
             self.line_status()
-            phase("idle","模拟总线已连接" if sim else "机械臂已连接","")
+            phase("idle","机械臂已连接","等待新鲜反馈，未使能")
         except BaseException:
             self.close_cameras()
             self.owner.close()
@@ -765,8 +785,6 @@ class Desktop:
                     phase("handoff","等待当前操作退出","停止本轮可取消接管，不再推进旧任务。")
                 return
             self.cancel.clear()
-            if action in JOBS and self.lines.live is not None:
-                self.lines.live.arm_run()
             self.active_action=action
             threading.Thread(target=self.execute,args=(d,),daemon=True).start()
 

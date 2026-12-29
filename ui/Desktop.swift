@@ -56,7 +56,8 @@ struct WorkbenchStatus {
             title="离线验证"
             note="硬件接入已禁用。按 ⇧⌘D 查看日志与性能对照。"
         } else if !s.connected {
-            title="未连接"
+            title=s.hasFieldReport && !s.portDetected ? "未检测到串口" : "未连接"
+            note=s.fieldReason
         } else if s.action=="endGuide" {
             title="确认保持"
         } else if s.guiding {
@@ -95,7 +96,8 @@ struct WorkbenchStatus {
             "CONTACT_REPORTED":"已检测到夹爪接触",
             "GRIPPER_PAUSED":"夹爪速度为零"]
         let text=receipts[s.phase.detail] ?? s.phase.detail
-        let values=[note,s.phase.label,text,s.tipFeedback,s.axisNote,s.connected ? s.powerText:""]
+        let values=[note,s.phase.label,text,s.tipFeedback,s.axisNote,s.connected ? s.powerText:"",
+                    s.hasFieldReport ? s.fieldReason:""]
         var seen=Set<String>()
         details=values.filter{!$0.isEmpty && seen.insert($0).inserted}.joined(separator:"\n")
     }

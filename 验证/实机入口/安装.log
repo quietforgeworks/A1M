@@ -1,0 +1,8 @@
+A1M {'motion': '1.2.3', 'vision': '1.3.1', 'position': '1.3.0', 'workflow': '1.3.1', 'camera': '1.0.0', 'drivers': '1.0.0'} filters Options(arm=True, images=True, relative=True, reject_isolated_middle=True, lateral_assist=True)
+controller native legacy NativeBus connected=False profile A1
+controller robotune robotune_rev488 NativeBus connected=False profile A1
+configured port /dev/cu.usbserial-FTC3SIZI present False
+native import, joint calibration, camera bundle, lock file and USB jobs OK
+heartbeat {'native': True, 'present': False, 'port': '/dev/cu.usbserial-FTC3SIZI', 'freshPair': False, 'cameraReason': '相机未启动', 'reason': '未发现指定串口 /dev/cu.usbserial-FTC3SIZI', 'build': 'A1M', 'feedLimit': None, 'insertLimit': None}
+常规待机通过。未申请设备锁、打开相机或发送设备指令。未验证真实反馈。
+/Users/pray/Applications/A1M

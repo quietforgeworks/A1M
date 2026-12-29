@@ -118,6 +118,10 @@ extension SelfCheck {
             precondition(ok,"Offline workflow failed: "+name)
             count += 1
         }
+        require(!Station.checksOnly(["R1Workbench"],[:]),"field default")
+        require(Station.checksOnly(["R1Workbench","--verify"],[:]),"verify guard")
+        require(Station.checksOnly(["R1Workbench","--ui-review"],[:]),"preview guard")
+        require(Station.checksOnly(["R1Workbench"],["R1_SIM_ONLY":"1"]),"inherited device restriction")
         let s=Station(verifying:true)
         s.receive(["online":true,"microCalibration":["applied":true,"message":"verified"]])
         let feedback:[String:Any]=[
@@ -138,6 +142,23 @@ extension SelfCheck {
         idle.fresh=false
         require(!idle.canEnable && idle.enableReason != nil,"explain unavailable")
         require(s.manual && s.canRun("usbInsert"),"manual")
+        let live=Station(verifying:false)
+        live.online=true
+        live.calibrationOK=true
+        live.activeController=WorkbenchController(rawValue:"native")
+        live.jawSpeed=50
+        var packetCheck=beat
+        packetCheck["field"]=["native":true,"present":true,"freshPair":false,"reason":"缺少新帧","port":"test"] as [String:Any]
+        live.receive(packetCheck)
+        require(!live.canRun("usbInsert"),"no stale camera entry")
+        packetCheck["field"]=["native":true,"present":true,"freshPair":true,"reason":"","port":"test"] as [String:Any]
+        live.receive(packetCheck)
+        require(live.canRun("usbInsert") && live.canRun("usbRemove") && live.canRun("usbGrasp"),"field jobs enabled by feedback")
+        require(!live.send("usbInsert"),"explicit field confirmation")
+        packetCheck["sim"]=true;live.receive(packetCheck)
+        require(!live.canRun("usbInsert"),"no simulated fallback")
+        packetCheck["sim"]=false;packetCheck["cameraGeometryReady"]=false;live.receive(packetCheck)
+        require(!live.canRun("usbInsert"),"no unverified geometry")
         require(s.canGoInitial && s.canGuide && s.canRecord,"shared controls")
         for key in ["enable","initialPose"] {
             let params:[String:Any]=key=="enable" ? ["confirmed":true,"initialPose":true]:["confirmed":true]

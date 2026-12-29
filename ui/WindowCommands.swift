@@ -41,7 +41,7 @@ import Combine
         window.toolbarStyle = .unified
         window.toolbar=mainBar
         window.title="R1-7A 工作台"
-        window.subtitle="USB-C   ·   A1M"
+        window.subtitle="A1M   ·   USB-C 实机测试"
         window.tabbingMode = .disallowed
         createMenu()
         if !s.verifying {
