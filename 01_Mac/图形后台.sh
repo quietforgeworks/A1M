@@ -3,4 +3,5 @@ set -euo pipefail
 source "$(dirname "$0")/开发环境.sh"
 cd "$root"
 unset R1_SDK_DIR R1_CONFIG R1_VERIFIED_BUFFERED_ARM3
+export R1_SIM_ONLY=1
 exec "$py" -B -u -m r1_control.desktop_bridge "$@"
