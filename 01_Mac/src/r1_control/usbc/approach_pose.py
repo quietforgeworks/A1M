@@ -388,8 +388,9 @@ def try_approach(job,p,r,target):
     if h<max(spec.height+4.,19.) or (h<28. and shift<3. and turn<.06):
         return False
     prior=getattr(job,'preinsert_attempt',None)
-    if not repeat and prior is not None and np.linalg.norm(prior[0]-spec.center)<6. and abs(delta(prior[1],spec.angle))<.14:
-        if h<prior[2]+6.:return False
+    if (not repeat and prior is not None and np.linalg.norm(prior[0]-spec.center)<6. and abs(delta(prior[1],spec.angle))<.14
+        and h<prior[2]+6.):
+        return False
     job.preinsert_attempt=(spec.center.copy(),spec.angle,spec.height)
     if not repeat:job.status("直达预插位置","同一身位预检至孔底，先停在端面上方复测",.51)
     try:

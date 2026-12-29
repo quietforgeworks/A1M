@@ -458,17 +458,17 @@ class LiveHost:
             if not (self.high_line and self.local_window is None and self.room is None
                     and self._drive_phase(phase)):
                 drive=None
-            elif np.any(drive):
-                # Do the FK outside the bus lock, sampling the last acknowledged
-                # encoder packet rather than the requested joint positions.
-                if self.model.fk(self.confirmed_q)[0][2]<=120.:
-                    self.high_line=False
-                    drive=None
-        if drive is not None:
-            if (self.arm.config.cartesian_backend!='legacy' or np.max(abs(drive))>.45000001
+            # Do the FK outside the bus lock, sampling the last acknowledged
+            # encoder packet rather than the requested joint positions.
+            elif (np.any(drive)
+                and self.model.fk(self.confirmed_q)[0][2]<=120.):
+                self.high_line=False
+                drive=None
+        if (drive is not None
+            and (self.arm.config.cartesian_backend!='legacy' or np.max(abs(drive))>.45000001
                 or np.any(drive*ref[1]<-1.e-10) or np.any((abs(ref[1])<1.e-12)&(abs(drive)>1.e-8))
-                or phase in ('sweep','restore','blend','measure','settle')):
-                raise ValueError('关节响应与本拍参考不一致')
+                or phase in ('sweep','restore','blend','measure','settle'))):
+            raise ValueError('关节响应与本拍参考不一致')
         with self.arm._lock:
             self._check_locked()
             if self.cancelled():raise LineCancelled('已停止')

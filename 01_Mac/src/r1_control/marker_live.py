@@ -507,12 +507,12 @@ class LiveMarker:
             self.poll()
             if watch_settled and not early:
                 current = self.op.last_move
-                if current is not None and current is not previous_receipt and current.get("samples",0)>3:
-                    if stillness.observe(self.state(),time.monotonic()):
-                        early=True
-                        measured=current.get("error",{})
-                        self.log.note("marker_settled_outside_receipt", phase=step.name, residual=measured)
-                        raise ArrivalTimeout("动作已停稳，重新复核当前位姿")
+                if (current is not None and current is not previous_receipt and current.get("samples",0)>3
+                    and stillness.observe(self.state(),time.monotonic())):
+                    early=True
+                    measured=current.get("error",{})
+                    self.log.note("marker_settled_outside_receipt", phase=step.name, residual=measured)
+                    raise ArrivalTimeout("动作已停稳，重新复核当前位姿")
             return False
 
         try:
@@ -851,9 +851,9 @@ class LiveMarker:
             area = cv.contourArea(contour)
             (cx,cy),radius = cv.minEnclosingCircle(contour)
             center = np.array([cx+x,cy+y])
-            if 2 <= radius <= size*.72 and .44*np.pi*radius**2 <= area <= .99*np.pi*radius**2:
-                if np.linalg.norm(center-expected) <= size*.7:
-                    candidates.append(center)
+            if (2 <= radius <= size*.72 and .44*np.pi*radius**2 <= area <= .99*np.pi*radius**2
+                and np.linalg.norm(center-expected) <= size*.7):
+                candidates.append(center)
         require(len(candidates)==1, "未复核到唯一笔帽区域")
         return candidates[0]
 

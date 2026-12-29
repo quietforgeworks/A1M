@@ -131,8 +131,9 @@ def _evaluate(image,face,*,verify=True):
         # the fingers or the USB-C slot. Such a pose needs corroboration
         # from the physical perimeter. Three-mark candidates already have
         # that prerequisite, and retain their separate temporal safeguards.
-        if axis<.93 or getattr(face,'post_error_px',np.inf)>1.35:
-            if _edges(native,c,R,extended) is None:return None
+        if ((axis<.93 or getattr(face,'post_error_px',np.inf)>1.35)
+            and _edges(native,c,R,extended) is None):
+            return None
     return dict(skin=skin,solid=solid,slit=int(slit.sum()),axis=axis,
                 margin=float(np.median(margin)),inside=float(np.median(inside)))
 
@@ -156,8 +157,7 @@ def inspect_post(image,face):
         v=_evaluate(image,face)
     except (AttributeError,TypeError,ValueError,IndexError,cv.error):
         return False
-    if v is None or v['slit']>=5 or _hand(v):return False
-    return True
+    return not (v is None or v['slit']>=5 or _hand(v))
 
 
 def hand_at_contact(image,sleeve,left,right):

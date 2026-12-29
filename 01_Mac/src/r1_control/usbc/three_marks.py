@@ -20,7 +20,7 @@ def near_triples(pts):
             if not (78**2<dd<220**2 and w[0]>.85*np.sqrt(dd)
                     and min(a[1],b[1])>493 and max(a[1],b[1])<820):continue
             for k,c in enumerate(pts):
-                if k==i or k==j:continue
+                if k in (i, j):continue
                 along=(c-a)@w/dd
                 h=(w[1]*(c-a)[0]-w[0]*(c-a)[1])/dd
                 if not (1.02<h<1.85 and min(abs(along),abs(1.-along))<.36):continue

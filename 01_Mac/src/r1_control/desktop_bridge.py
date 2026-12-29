@@ -345,7 +345,7 @@ class Desktop:
                     self.last_metric=("稳长边，修短边" if fields['hold']=='along' else "稳短边，修长边")+f"  ·  {fields['gap']:.2f} mm"
                 elif event=='plug_axis':
                     self.last_pose_note=f"夹持角 {fields['estimate_deg']:+.2f}°"
-                elif event=='slip' or event=='grip_shift':
+                elif event in ('slip','grip_shift'):
                     self.last_metric="握持位置已变化，重新观测"
                 elif event=='wait_ready':
                     self.last_metric="已脱离 · 高位保持，等待重新插入"
@@ -630,11 +630,11 @@ class Desktop:
             if not session.sealed:session.revoke()
             session.restore_speed()
             self.ai=False;self.kind='standby'
-            if self.op.sealed and not self.arm._stop_unconfirmed and getattr(self.op,"hold_requested",False):
-                if self.op.retry_manual or self.cancel.is_set():
-                    self.op.retry_manual=True
-                    self.op.retry_goal=None
-                    self.kind="manual"
+            if (self.op.sealed and not self.arm._stop_unconfirmed and getattr(self.op,"hold_requested",False)
+                and (self.op.retry_manual or self.cancel.is_set())):
+                self.op.retry_manual=True
+                self.op.retry_goal=None
+                self.kind="manual"
             self.block=bool(self.op.sealed or self.arm._stop_unconfirmed)
         if self.block:
             phase("attention","AI 已停止 · 待核查",self.arm._stop_unconfirmed or session.reason or "请核对现场后恢复手动。")
@@ -964,20 +964,20 @@ class Desktop:
             # Only a deliberate cooperative cancellation may release the
             # previous owner. Never clear a hardware or unconfirmed-stop latch.
             if (self.cancel.is_set() and self.arm and not self.arm._stop_unconfirmed
-                and (isinstance(exc,hw.StopRequest) or str(exc)=="现场已取消")):
-                if not self.op.sealed or getattr(self.op,"hold_requested",False):
-                    self.op.sealed=False
-                    self.block=False
-                    if self.kind=="auto":
-                        self.op.park=np.radians(self.park.copy())
-                        from .kinematics import ArmKinematics
-                        self.op.planner=ArmKinematics.from_config(self.arm.config)
-                        self.kind="standby";self.init=False;self.task=None;self.manual_anchor=None
-                    elif not self.kind and self.arm.mode==ControlMode.CARTESIAN:
-                        self.op.park=np.radians(qdeg(self.arm.state_dict()))
-                        from .kinematics import ArmKinematics
-                        self.op.planner=ArmKinematics.from_config(self.arm.config)
-                        self.kind="standby"
+                    and (isinstance(exc,hw.StopRequest) or str(exc)=="现场已取消")
+                and (not self.op.sealed or getattr(self.op,"hold_requested",False))):
+                self.op.sealed=False
+                self.block=False
+                if self.kind=="auto":
+                    self.op.park=np.radians(self.park.copy())
+                    from .kinematics import ArmKinematics
+                    self.op.planner=ArmKinematics.from_config(self.arm.config)
+                    self.kind="standby";self.init=False;self.task=None;self.manual_anchor=None
+                elif not self.kind and self.arm.mode==ControlMode.CARTESIAN:
+                    self.op.park=np.radians(qdeg(self.arm.state_dict()))
+                    from .kinematics import ArmKinematics
+                    self.op.planner=ArmKinematics.from_config(self.arm.config)
+                    self.kind="standby"
             if self.op and self.op.sealed:self.block=True
             if action=="enable" and self.arm and self.arm._rt is not None and self.arm._rt.startup_aborted:
                 self.block=True;self.kind="standby"

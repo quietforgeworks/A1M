@@ -174,15 +174,15 @@ class Workpoint:
                         return item,tuple(s for s,_ in seen)
                 continue
             seen.clear()
-            if allow_global and s.scene is not None:
-                # high_view also returns True while waiting for the second
-                # and third global exposures. Only a real command consumes
-                # the high-to-wrist transfer.
-                if high_view(j,s,p,r) and j.observing and j.arm.dispatched:
-                    self.started=True
-                    allow_global=False
-                    last=time.monotonic_ns()
-                    j.view_deadline=time.monotonic()+2.5
+            # high_view also returns True while waiting for the second
+            # and third global exposures. Only a real command consumes
+            # the high-to-wrist transfer.
+            if (allow_global and s.scene is not None
+                and high_view(j,s,p,r) and j.observing and j.arm.dispatched):
+                self.started=True
+                allow_global=False
+                last=time.monotonic_ns()
+                j.view_deadline=time.monotonic()+2.5
 
     def acquire(self,progress,*,transfer,path):
         """Return the live collaboration window and the measured tip transform."""

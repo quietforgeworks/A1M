@@ -52,9 +52,10 @@ class MeasuredArc:
             or not 0<=clock-int(ticks.max()) or clock-int(ticks.min())>45_000_000):return False
         first=self._time is None
         dt=.035 if first else now-self._time
-        if not first:
-            if (not 0.<dt<=.12 or np.any(ticks<=self._stamps)
-                or np.max(ticks-self._stamps)>120_000_000):return False
+        if (not first
+            and (not 0.<dt<=.12 or np.any(ticks<=self._stamps)
+                or np.max(ticks-self._stamps)>120_000_000)):
+            return False
         # A self-crossing path must not let one pose jump to a later branch.
         # Bound the search by a *maximum* physical displacement. Time alone
         # never earns credit and an outlier cannot move the search window.

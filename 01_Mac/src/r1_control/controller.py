@@ -232,10 +232,10 @@ class ArmController(CartesianControl):
                 bus.step(zero_arm, zero_grip)
                 time.sleep(0.015)
                 snap = bus.snapshot()
-                if snap.all_arm_ready:
-                    # Give gripper one extra cycle if enabled
-                    if not self.config.gripper.enabled or snap.gripper_ready:
-                        break
+                # Give gripper one extra cycle if enabled
+                if (snap.all_arm_ready
+                    and (not self.config.gripper.enabled or snap.gripper_ready)):
+                    break
             if not snap.all_arm_ready:
                 missing = [f"J{i + 1}" for i, fb in enumerate(snap.arm) if not fb.ready]
                 raise TimeoutError(

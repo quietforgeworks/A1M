@@ -320,12 +320,12 @@ class Pi05PolicyRunner:
             ctrl.set_speed_scale(speed_scale)
 
             # 2) Optional smooth S-curve reset to ready/home
-            if reset_home:
-                if not self._move_to_ready_or_home(ctrl):
-                    with self._lock:
-                        if not self._stop_evt.is_set():
-                            self._last_error = f"{arm_name}: homing aborted"
-                    return
+            if (reset_home
+                and not self._move_to_ready_or_home(ctrl)):
+                with self._lock:
+                    if not self._stop_evt.is_set():
+                        self._last_error = f"{arm_name}: homing aborted"
+                return
 
             if self._stop_evt.is_set():
                 return

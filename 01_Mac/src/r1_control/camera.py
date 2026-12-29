@@ -560,9 +560,9 @@ class CameraStream:
             return str(p.resolve()) if p.exists() else None
         now = time.monotonic()
         cached = self._resolve_cache.get(want_depth)
-        if cached is not None and (now - cached[0]) < 3.0:
-            if cached[1] is None or Path(cached[1]).exists():
-                return cached[1]
+        if (cached is not None and (now - cached[0]) < 3.0
+            and (cached[1] is None or Path(cached[1]).exists())):
+            return cached[1]
         resolved = resolve_v4l2_device(spec, want_depth=want_depth)
         self._resolve_cache[want_depth] = (now, resolved)
         return resolved

@@ -267,12 +267,12 @@ class Overview:
                     self.pending_center=None
                     if gap<1.8:center=old+.23*(center-old)
                     elif gap<42.:center=old+.62*(center-old)
-                    elif 0<=stamp-self.last_center_stamp<300_000_000:
-                        # One distant innovation cannot teleport the displayed housing.
-                        if not (pending and 0<stamp-pending[0]<220_000_000
-                                and np.linalg.norm(center-pending[1])<16.):
-                            self.pending_center=(stamp,center.copy())
-                            center=old.copy();long=ux.copy();state=1;tag='位置复核'
+                    # One distant innovation cannot teleport the displayed housing.
+                    elif (0<=stamp-self.last_center_stamp<300_000_000
+                        and not (pending and 0<stamp-pending[0]<220_000_000
+                            and np.linalg.norm(center-pending[1])<16.)):
+                        self.pending_center=(stamp,center.copy())
+                        center=old.copy();long=ux.copy();state=1;tag='位置复核'
             if self.pending_center is None:
                 self.last_center_stamp=getattr(getattr(shot,'scene',None),'ns',0) or getattr(shot.wrist,'ns',0)
             self.prev=(center.copy(),long.copy())
@@ -388,11 +388,11 @@ class Overview:
             self.saved_opening=opening
         synchronized=False
         if follow and arm is not None:
-            if (opening>=.18 or part in (2,3) or (part==0 and not arm.manual_view)
-                or (self.grasp.width is not None and abs(opening-self.grasp.width)>.018)):
-                if self.grasp.offset is not None:
-                    from .display_grasp import DisplayGrasp
-                    self.grasp=DisplayGrasp()
+            if ((opening>=.18 or part in (2,3) or (part==0 and not arm.manual_view)
+                    or (self.grasp.width is not None and abs(opening-self.grasp.width)>.018))
+                and self.grasp.offset is not None):
+                from .display_grasp import DisplayGrasp
+                self.grasp=DisplayGrasp()
             if s:
                 if part in (1,4) and opening<.18:
                     _,origin,r,_=self.links(s.q)

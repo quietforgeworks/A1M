@@ -229,10 +229,10 @@ def finish_air_check(job,samples,tip,now):
         n=job.baseline[-1]
         if min(float((p-c)@n) for p in (tip,job.arm.commanded_tip())
                for c in (job.baseline[2],job.target.xyz))<=1.65:return False
-    if getattr(job,'early_load',False):
-        if not all(s.separation>=.76 and (s.visible_metal_px or 0)>=28 for s in samples):
-            job.status("复核孔外位置","等待外露金属和孔沿重新可见，保持夹持",.78)
-            return False
+    if (getattr(job,'early_load',False)
+        and not all(s.separation>=.76 and (s.visible_metal_px or 0)>=28 for s in samples)):
+        job.status("复核孔外位置","等待外露金属和孔沿重新可见，保持夹持",.78)
+        return False
     n=job.baseline[-1]
     displacement=job.target.xyz-job.baseline[2]
     if (abs(displacement@n)>.8 or np.linalg.norm(displacement)>2.

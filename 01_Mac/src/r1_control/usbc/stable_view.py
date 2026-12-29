@@ -16,10 +16,11 @@ class ViewHistory:
         direction=end-q
         if np.max(abs(direction))<5.:return True
         reverse=float((goal-previous)@direction)<-.65*np.linalg.norm(goal-previous)*np.linalg.norm(direction)
-        if reverse and np.linalg.norm(q-previous)>5.:
-            # Do not reverse a just-completed sweep to get another oblique
-            # picture of the same face. A closer on-axis approach is useful.
-            if np.linalg.norm(point-face)>=np.linalg.norm(prior-face)-6.:return False
+        # Do not reverse a just-completed sweep to get another oblique
+        # picture of the same face. A closer on-axis approach is useful.
+        if (reverse and np.linalg.norm(q-previous)>5.
+            and np.linalg.norm(point-face)>=np.linalg.norm(prior-face)-6.):
+            return False
         for observed,start,finish,place in self.rows:
             if (np.linalg.norm(face[:2]-observed[:2])<13.
                 and np.linalg.norm(place-point)<10. and np.max(abs(end-finish))<9.):return False

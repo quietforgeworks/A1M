@@ -457,8 +457,9 @@ class GlobalMotion:
             if np.linalg.norm(nearest.xy-last)<=min(26.,3.+320.*gap):
                 qualifying=[nearest]
             else:self.pending.clear()
-        if not self.pending and len(qualifying)>1 and np.linalg.norm(qualifying[0].xy-qualifying[1].xy)>10:
-            if qualifying[0].confidence-qualifying[1].confidence<.03:return False
+        if (not self.pending and len(qualifying)>1 and np.linalg.norm(qualifying[0].xy-qualifying[1].xy)>10
+            and qualifying[0].confidence-qualifying[1].confidence<.03):
+            return False
         self.pending.append((stamp,qualifying[0]))
         if len(self.pending)<3:return False
         (t0,a),(t1,b),(t2,c)=self.pending

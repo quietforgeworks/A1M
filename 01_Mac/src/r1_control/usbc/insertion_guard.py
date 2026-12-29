@@ -1013,9 +1013,9 @@ def retry_after_contact(job,reason,*,precontact=False):
                 grip=job.check_held(job.arm.read())
                 if hasattr(job,"track_slip"):
                     job.track_slip(shot,grip)
-                    if relocation is not None and time.monotonic_ns()-start>300_000_000:
-                        if displaced_before_retry(job,relocation,shot,time.monotonic_ns()):
-                            return None
+                    if (relocation is not None and time.monotonic_ns()-start>300_000_000
+                        and displaced_before_retry(job,relocation,shot,time.monotonic_ns())):
+                        return None
                     if not job.grip_ready():
                         shots.clear()
                         job.status("复核夹持","待夹持位置可确认后再判断退离",.76)
@@ -1406,11 +1406,12 @@ def retry_after_contact(job,reason,*,precontact=False):
                     continue
                 if not untouched and not (moved>=.65 and height>=2.5 and span-width>=.35
                     and moved-shift@normal>=.55 and np.linalg.norm(here-p-normal*moved)<.85):continue
-                if visual_retry and (height<=2.4 or float((job.arm.commanded_tip()-current)@normal)<=2.4):
-                    # Only a confirmed, still-unentered, independently unloaded
-                    # tip may return to a guarded lift. No pressure replay.
-                    if (not untouched or height<=1.2 or getattr(job,'rest_retry',False)
-                        or np.linalg.norm(here-p-normal*moved)>.85):continue
+                # Only a confirmed, still-unentered, independently unloaded
+                # tip may return to a guarded lift. No pressure replay.
+                if (visual_retry and (height<=2.4 or float((job.arm.commanded_tip()-current)@normal)<=2.4)
+                    and (not untouched or height<=1.2 or getattr(job,'rest_retry',False)
+                        or np.linalg.norm(here-p-normal*moved)>.85)):
+                    continue
                 if height<=2.4 and (not untouched or getattr(job,'rest_retry',False)):continue
                 try:
                     monitor=StrokeMonitor(job.effort,-normal,job.cfg,time.monotonic())

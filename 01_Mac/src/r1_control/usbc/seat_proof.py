@@ -221,13 +221,14 @@ def height_conflict(job):
                   and state.depth_mm is not None and other.depth_mm is not None)
         if terminal:
             depth=min(state.depth_mm,other.depth_mm)
-            if depth<goal-.30:
-                # The two views can carry different sub-millimetre origins.
-                # Require a full optical history and pass through the stricter
-                # release audit below. Never clear a large residual here.
-                if not (goal-.36<=depth and bias is not None and abs(bias)<=.08
-                        and abs(state.depth_mm-other.depth_mm)<.06
-                        and clear_travel(job,goal,bias)):return True
+            # The two views can carry different sub-millimetre origins.
+            # Require a full optical history and pass through the stricter
+            # release audit below. Never clear a large residual here.
+            if (depth<goal-.30
+                and not (goal-.36<=depth and bias is not None and abs(bias)<=.08
+                    and abs(state.depth_mm-other.depth_mm)<.06
+                    and clear_travel(job,goal,bias))):
+                return True
             if bias is not None and bias<-.30:
                 # The negative offset does not establish either depth or
                 # contact. Accept only simultaneous independent seating

@@ -268,9 +268,9 @@ class StreamingVideoWriter:
             finally:
                 self._cv_writer = None
 
-        if keep and ok and not self._failed and self.frame_count > 0 and self.path.is_file():
-            if self.path.stat().st_size > 0:
-                return self.path
+        if (keep and ok and not self._failed and self.frame_count > 0 and self.path.is_file()
+            and self.path.stat().st_size > 0):
+            return self.path
 
         self.path.unlink(missing_ok=True)
         return None
