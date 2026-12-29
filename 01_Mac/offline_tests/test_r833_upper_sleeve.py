@@ -97,10 +97,10 @@ def test_short_bevel_needs_two_pads_and_cannot_follow_the_cable():
 
 def test_recorded_bright_rebuild_and_shadowed_settle():
     root = Path(__file__).resolve().parents[2]
-    video = root.parent/'R8.32/.build/红标试教/腕部.mp4'
+    from a1_recording import wrist_video
+    video = wrist_video("红标试教")
     baseline = root/'验证/红标与夹持锁定/R833_final.csv'
-    if not video.exists() or not baseline.exists():
-        pytest.skip('Independent marked-cable video is outside the application.')
+    assert baseline.is_file(), "缺少逐帧数据"
     with baseline.open() as file:
         frames = [int(row['frame']) for row in csv.DictReader(file)
                   if 53.92<=float(row['time'])<54.31 or 65.0<=float(row['time'])<66.]

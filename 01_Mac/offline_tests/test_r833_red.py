@@ -82,12 +82,10 @@ def test_warm_metal_without_a_saturated_core_cannot_be_exempted():
     ('三步试教',5604,False,True),
 ])
 def test_recorded_red_reflections_and_fingers(clip,frame,paint,hand):
-    from pathlib import Path
     import cv2 as cv
     from r1_control.usbc.grip_pose import observe_grip
-    video=Path(__file__).resolve().parents[3]/'R8.32/.build'/clip/'腕部.mp4'
-    if not video.is_file():
-        pytest.skip('Independent video is outside the application.')
+    from a1_recording import wrist_video
+    video=wrist_video(clip)
     reader=cv.VideoCapture(str(video))
     try:
         assert reader.set(cv.CAP_PROP_POS_FRAMES,frame)

@@ -1,7 +1,7 @@
 """A1 guardrails. Read genuine records, never create a hardware interface."""
 
 from pathlib import Path
-import csv, hashlib, os, sys, runpy
+import csv, hashlib, os, sys, runpy, json
 
 if os.environ.get("R1_SIM_ONLY") != "1" or not __debug__:
     raise RuntimeError("需要离线模式和完整断言")
@@ -62,14 +62,26 @@ for r, counts, events in history.data():
         ) == int(row["axial_commands"])
         if row["version"] == "R10.6":
             assert counts["grip_confirmed"] == counts["dispatch"] == 0
-assert not expected and not torque
+missing = {"tasks": sorted(expected), "torque": sorted(torque)}
+(history.D / "missing.json").write_text(json.dumps(missing, indent=2))
+if expected or torque:
+    print(
+        "现场记录缺失，继续独立核对录像。缺少任务及反馈",
+        len(expected),
+        len(torque),
+        flush=True,
+    )
 print(
     "历史任务和夹爪反馈核对完成",
-    len(table("运行事件简表")),
-    len(table("现场启动与夹持")),
+    len(table("运行事件简表")) - len(expected),
+    len(table("现场启动与夹持")) - len(torque),
     flush=True,
 )
 runpy.run_path(str(ref / "脚本/replay.py"), run_name="__main__")
 compare("实录逐帧")
 compare("实录窗口")
+if expected or torque:
+    raise SystemExit(
+        "历史证据不全，未通过完整性检查。缺项见 验证/A1M/现场复现/missing.json"
+    )
 print("与冻结 A1 一致。历史未通过项仍然未通过。")
