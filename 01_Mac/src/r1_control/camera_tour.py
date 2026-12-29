@@ -299,7 +299,6 @@ class Survey:
             if transfer._follow(self.op,route,opening,active,self.monitor):
                 self.op.trail.clear()
                 self.host.manual_anchor=None
-                self.host.retry_from_here=False
                 self.host.last_plug_geometry=None
                 return True
         raise RuntimeError("巡拍起点持续变化，未下发下一段")

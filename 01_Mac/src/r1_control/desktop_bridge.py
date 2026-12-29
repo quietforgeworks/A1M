@@ -70,6 +70,14 @@ def panel_state(v):
     return dict(mm=v.position_mm,deg=v.rotation_deg,panel=panel,
                 panelDefaults=protection.defaults,panelMaximum=protection.maximum)
 
+# These retired commands must never reach the manual dispatcher or clear
+# the active USB grip reference. Older clients still receive a completion.
+RETIRED_ACTIONS = frozenset({
+    "initialize", "pick", "cycle", "check", "retryHere",
+    "markerRehearsal", "markerLive", "markerHover", "markerLift",
+})
+
+
 class Desktop:
     def __init__(self):
         self.arm=self.op=self.cam=None
@@ -98,12 +106,7 @@ class Desktop:
         self.gate=threading.Lock()
         self.switch=threading.Lock()
         self.pending_ai=False
-        self.retry_from_here=False
-        self.contact_view=False
         self.preview_target="battery"
-        self.marker_wrist_overlay=None
-        self.marker_global_visible=True
-        self.layout_overlay=False
         self.layout_q=None
         self.active_action=""
         self.revision=0
@@ -115,8 +118,6 @@ class Desktop:
         self.ai=False
         self.sim=False
         self.last=None
-        self.task=None
-        self.auto_retry=False
         self.manual_anchor=None
         self.block=False
 
@@ -393,9 +394,9 @@ class Desktop:
                 op=self.op
                 meta.update(cameraGeometryReady=self.rig.legacy,nextAction=self.next_action,tipFeedback=self.last_metric,axisNote=self.last_pose_note,
                             sessionActive=arm is not None,activeAction=self.active_action)
-                meta.update(pendingAI=self.pending_ai,retryHere=self.retry_from_here and self.kind=="paused",canRetry=bool(meta["recoverable"] and op and op.retry_goal is not None),
-                            autoRetry=self.auto_retry and self.kind=="auto" and self.init,
-                            canCheck=self.task is not None and self.kind=="auto" and self.init)
+                # Preserve legacy status fields without modelling a retired loop.
+                meta.update(pendingAI=self.pending_ai, retryHere=False, autoRetry=False, canCheck=False,
+                            canRetry=bool(meta["recoverable"] and op and op.retry_goal is not None))
                 if arm and arm.is_connected:
                     s=arm.state_dict()
                     meta['retryStartup']=bool(s.get('startup_aborted') and self.kind=='standby'
@@ -493,14 +494,11 @@ class Desktop:
                     self.lines.detach()
                     self.close_cameras()
                     self.owner.close()
-                    self.contact_view=False
-                    self.marker_global_visible=True
-                    self.arm=self.op=self.task=None
+                    self.arm=self.op=None
                     self.init=self.ai=self.sim=self.block=False
                     self.kind=""
                     self.hold_review=''
                     self.manual_anchor=None
-                    self.auto_retry=self.retry_from_here=False
                     self.reset_display_target()
                     self.line_status()
 
@@ -617,8 +615,8 @@ class Desktop:
             self.op.park=np.radians(getattr(self,"park",qdeg(self.arm.state_dict())).copy())
         if self.cancel.is_set():raise RuntimeError("接管已取消")
         self.op.trail.clear()
-        self.manual_anchor=None;self.task=None
-        self.init=self.auto_retry=self.block=False
+        self.manual_anchor=None
+        self.init=self.block=False
         session=DirectAISession(self.op,self.images,self.cancel.is_set)
         self.kind='ai';self.ai=True
         session.notify=phase
@@ -675,6 +673,11 @@ class Desktop:
             phase("ready" if result["applied"] else "attention","控制参数核验",result["message"])
         return result["applied"]
 
+    def _completed(self, action):
+        emit(done=True,owner=self.kind,completedAction=action,sessionActive=self.arm is not None,
+             blocked=self.block,holdReview=self.hold_review,revision=self.revision,
+             nextAction=self.next_action,ai=self.ai,pendingAI=self.pending_ai)
+
     def submit(self,d):
         action=d["action"]
         if action=="shadowPreview":
@@ -712,13 +715,16 @@ class Desktop:
             return
         with self.switch:
             if action=="layoutOverlay":
-                self.layout_overlay=d.get("enabled") is True
+                return  # accepted legacy display hint, no live consumer
+            if action in RETIRED_ACTIONS:
+                if not self.gate.locked():
+                    phase("attention","旧任务入口已停用","请从工作台选择当前支持的任务。")
+                    self._completed(action)
                 return
             if action=="selectTask":
                 view = "paper" if d.get("target") == "marker" else "battery"
                 if view!=self.preview_target:self.reset_display_target()
                 self.preview_target = view
-                self.layout_overlay=d.get("layoutEnabled") is True
                 return
             if action=="cameraStop":
                 if self.active_action=="cameraCalibrate":
@@ -742,7 +748,7 @@ class Desktop:
             if action=="ai" and self.ai:return
             if not self.gate.acquire(False):
                 if (action=="ai" and d.get("takeover") is True and not self.sim and self.cam
-                    and self.active_action in ("move","home","grip","initialize","pick","cycle","check","hold","retry","retryHere")):
+                    and self.active_action in ("move","home","grip","hold","retry")):
                     self.pending_ai=True
                     self.cancel.set()
                     phase("handoff","等待当前操作退出","停止本轮可取消接管，不再推进旧任务。")
@@ -890,8 +896,7 @@ class Desktop:
                     if self.kind in ("auto","paused"):self.op.park=np.radians(getattr(self,"park",qdeg(s)).copy())
                     self.op.trail.clear()
                     self.manual_anchor=None
-                    self.retry_from_here=False
-                    self.kind="manual";self.init=False;self.auto_retry=False;self.task=None
+                    self.kind="manual";self.init=False
                     phase("ready","已转手动","当前位置保持不动。完成调整后请重新设定自动起点。")
                 elif action=='enable' and not self.kind:
                     if d.get('recoverOnly') is True and any(d.get(k) for k in ('initialPose','unfold','stationaryOnly')):
@@ -936,9 +941,6 @@ class Desktop:
                         from .manual_session import manual_jaw
                         if self.lines.live is not None:self.lines.live.reset_tool()
                         r=manual_jaw(self,d['pct'])
-                        if r['gripper']['opening']>.3:
-                            self.contact_view=False
-                            self.marker_global_visible=True
                     elif action=='initialPose':
                         from .initial_pose import move
                         shot=getattr(self.usb,'latest',None)
@@ -972,7 +974,7 @@ class Desktop:
                     self.op.park=np.radians(self.park.copy())
                     from .kinematics import ArmKinematics
                     self.op.planner=ArmKinematics.from_config(self.arm.config)
-                    self.kind="standby";self.init=False;self.task=None;self.manual_anchor=None
+                    self.kind="standby";self.init=False;self.manual_anchor=None
                 elif not self.kind and self.arm.mode==ControlMode.CARTESIAN:
                     self.op.park=np.radians(qdeg(self.arm.state_dict()))
                     from .kinematics import ArmKinematics
@@ -996,7 +998,7 @@ class Desktop:
                 else:
                     phase('attention','启动连接失败',str(exc))
             else:
-                phase('markerFailed' if action in ('markerRehearsal', 'markerLive', 'markerHover', 'markerLift') else 'attention','操作中断',str(exc))
+                phase('attention','操作中断',str(exc))
         finally:
             if action in ("move","home","initialPose","retry") and self.op and self.op.last_move:
                 try:
@@ -1023,9 +1025,7 @@ class Desktop:
                     self.active_action=""
                     self.gate.release()
                     self.revision+=1
-                    emit(done=True,owner=self.kind,completedAction=action,sessionActive=self.arm is not None,
-                         blocked=self.block,holdReview=self.hold_review,revision=self.revision,
-                         nextAction=self.next_action,ai=self.ai,pendingAI=self.pending_ai)
+                    self._completed(action)
     def run(self):
         # Bound Python handoff latency. Numerical kernels use single-threaded
         # OpenCV/BLAS; independent scene and wrist branches can overlap.
