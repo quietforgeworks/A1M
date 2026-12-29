@@ -1,0 +1,22 @@
+已加载组件 {'motion': '1.2.3', 'vision': '1.1.0', 'position': '1.1.0', 'workflow': '1.2.2', 'camera': '1.0.0', 'drivers': '1.0.0'}
+A1M / Robotune rev488 281bd59c578a 100.0 Hz  ·  J6 -0.785 0.785
+Kp [370.652  400.     217.798  391.891  200.     122.374   73.8525] Kd [0.585714 3.57199  2.       2.12702  2.       1.14092  1.44096 ]
+入口与资源通过 · 双摄、夹取、拔出、高位等待、重插与回限
+半折叠工作位 · 编码器角度 (-28.0, 30.0, 24.0, 60.0, -64.0, -14.0, -63.0)
+控制锁文件 /Users/pray/Documents/ChatGPT/视触融合/工作资料/2026-12-18_平放笔入盒/现场/.control.lock 存在
+运行环境 /Users/pray/Documents/ChatGPT/视触融合/工作资料/A1M_流程优化/01_Mac/.venv
+离线检查通过，未连接相机或机械臂。
+5 42 passed in 7.15s
+3 47 passed in 10.32s
+4 56 passed in 11.20s
+6 4 passed in 6.61s
+7 2 passed in 4.91s
+8 501 passed in 22.12s
+2 18 passed in 40.13s
+9 470 passed in 38.31s
+12 541 passed in 13.20s
+10 457 passed in 37.70s
+0 27 passed in 59.29s
+1 20 passed in 61.13s (0:01:01)
+11 469 passed in 38.46s
+checked 128 files, passed 2654 elapsed 73.3 s

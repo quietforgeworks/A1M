@@ -1,0 +1,18 @@
+{
+  "versions": {
+    "motion": "1.2.3",
+    "vision": "1.1.0",
+    "position": "1.1.0",
+    "workflow": "1.2.2",
+    "camera": "1.0.0",
+    "drivers": "1.0.0"
+  },
+  "sha256": {
+    "motion": "bfcd3f0ad8fbf805662f5c47da679dad0bd6145cfe6b5333cdcd7f6a061a168f",
+    "vision": "ba6b637766d36f96517152d676dcf8f0c70f38be7c5fbe653228766ceb9edfd4",
+    "position": "cf840b05a3ef219ec18df1df07a1b2872410b74ee9200e7e49c7856fddb0805d",
+    "workflow": "1e446f0683ebe4513f1772535ba2cca4349c2d1d1c54f41e928616655bac732b",
+    "camera": "24b7af0833be0e3f112cfb847565ef2c4bdb824bcf36882addb33df03a6e22d6",
+    "drivers": "e2f43a257fcc114069d2c2355e70796bf32bfbeb300a8328952ad5f26955367f"
+  }
+}

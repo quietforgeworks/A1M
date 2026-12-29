@@ -1,0 +1,5 @@
+{'near': {'total': 216, 'before': 216, 'after': 216, 'unchanged_rejection': 0}, 'linear': {'total': 126, 'before': 94, 'after': 94, 'unchanged_rejection': 32}, 'boundary': {'total': 162, 'before': 62, 'after': 66, 'unchanged_rejection': 96}}
+{'logs': 70, 'requests': 3162, 'near_same': 272, 'matches': 298, 'runs': 20, 'adjacent': 191}
+........................................................................ [ 90%]
+........                                                                 [100%]
+80 passed in 1.62s

@@ -32,6 +32,9 @@ def build():
         a,b=[statistics.median(c[key] for c in cycles if c['build']==name) for name in ['baseline','candidate']]
         timing[key]=dict(n=3,base=a,dev=b,ratio=a/b,unit='s')
     data=dict(logs=runs,total=len(refs),perf=timing,reach=json.loads((out/'reach.json').read_text()),recover=json.loads((out/'recovery.json').read_text()))
+    flow=root/'验证/流程优化'
+    data['flow']=json.loads((flow/'可达性.json').read_text())['summary']
+    data['screen']=json.loads((flow/'历史筛查.json').read_text())
     encoded=json.dumps(data,separators=(',',':'),ensure_ascii=False,allow_nan=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     html=(here/'index.html').read_text().replace('/*PAYLOAD*/',encoded)
     tmp=root/'.诊断.tmp'

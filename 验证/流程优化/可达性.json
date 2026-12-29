@@ -1,0 +1,5576 @@
+{
+  "summary": {
+    "near": {
+      "total": 216,
+      "before": 216,
+      "after": 216,
+      "unchanged_rejection": 0
+    },
+    "linear": {
+      "total": 126,
+      "before": 94,
+      "after": 94,
+      "unchanged_rejection": 32
+    },
+    "boundary": {
+      "total": 162,
+      "before": 62,
+      "after": 66,
+      "unchanged_rejection": 96
+    }
+  },
+  "rows": [
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        2.6426377398592202,
+        -324.63953948619564,
+        89.76553942352646
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        7.080774484880028,
+        -308.84050017446225,
+        93.98474151377229
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        4.970042764212583,
+        -317.6480317201783,
+        86.34290772463295
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -5.852340027123306,
+        -318.32370551627827,
+        93.60991848341882
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        2.212699590451912,
+        -327.33845699515683,
+        86.34047329717198
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        1.3859584754808105,
+        -309.24671607001665,
+        94.07944652019958
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        0.6800813276681148,
+        -321.91265610244477,
+        81.05789294896489
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        5.778312090880738,
+        -325.30999089134104,
+        92.89979601674725
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        1.7437800418032978,
+        -319.67327198141874,
+        81.88873177102872
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        6.291312801745549,
+        -328.78609525693867,
+        82.65204663910143
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -12.109328307240402,
+        -321.7807132747064,
+        92.15645735667934
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        2.327836206515018,
+        -317.31061261404494,
+        83.23022990440198
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -3.118223739443196,
+        -308.5566606110608,
+        90.2339601073475
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -0.41676499305518666,
+        -327.0833464562834,
+        84.913829521329
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -8.371174373327575,
+        -307.98866606531413,
+        93.03135321187061
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        2.939996012571555,
+        -307.0672201246703,
+        90.51694613949662
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -4.31975627814877,
+        -329.59606804376534,
+        91.0416814064633
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        11.03065958236684,
+        -311.64318811393184,
+        92.8773927741773
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        13.070022106801519,
+        -322.9839190561591,
+        84.66185560948253
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        12.675349326507723,
+        -314.16908688141245,
+        80.66635109949469
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        10.603612755772533,
+        -311.1668217118803,
+        85.23756505784782
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        3.52433893633862,
+        -315.41521482614814,
+        86.77413691155229
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        12.33130505175193,
+        -319.2235061078919,
+        81.27462261636177
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -6.361828464858181,
+        -311.04610239184717,
+        92.32404326667083
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -0.07729869143525381,
+        -307.51938091621355,
+        80.36218997733299
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -7.765056478938187,
+        -308.2867521244908,
+        81.33842805243633
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        6.677342242003621,
+        -325.9118472163346,
+        88.98189355747293
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        11.568959732657254,
+        -318.41133170610465,
+        80.3391922943383
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -13.5649416218481,
+        -323.92457035244803,
+        81.24682521067919
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        3.5030684038430806,
+        -326.0689635339992,
+        86.86052665282538
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        7.242319516848081,
+        -318.84069322474005,
+        84.4919552763749
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        10.671733591468152,
+        -318.83385282303675,
+        86.17757366711075
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -1.5855681075476271,
+        -317.5451018343024,
+        88.36104459607625
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        13.226407972411968,
+        -325.9491954422594,
+        82.89603896663372
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        9.869039920038473,
+        -320.0152780949067,
+        89.30444582425903
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -2.0908655019268276,
+        -311.08375787325997,
+        90.48710364666127
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        7.939320826158971,
+        -307.1814646761539,
+        87.7929319733695
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        1.5116572378041435,
+        -314.8464715024779,
+        81.61175864016653
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        8.539604169942024,
+        -321.28658859539365,
+        94.26988735743552
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -1.9867753569480175,
+        -323.56353939464213,
+        82.2340084295436
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -14.199654434337484,
+        -312.9805840403213,
+        87.47810750113744
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        10.309992909102341,
+        -312.0967665011012,
+        82.6386802894753
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -7.970710358824911,
+        -307.2366372202974,
+        84.65266108001214
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        4.346216056701031,
+        -307.404434251625,
+        94.2368054133666
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        0.07341776821513024,
+        -322.62402395887904,
+        83.3330784846823
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        10.36893200524097,
+        -321.1888097464897,
+        80.93133265992606
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        0.7402439891530397,
+        -329.61614343435275,
+        87.23943646566062
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -10.59591203334035,
+        -306.8983643975676,
+        82.46698122801978
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        1.451162003230957,
+        -324.82899389422755,
+        83.86827927016192
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -13.466504284442044,
+        -328.15251976183566,
+        92.60352863064887
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -8.13294508400189,
+        -325.6222532582659,
+        86.83542426258033
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -13.808878801515297,
+        -316.40642075829646,
+        87.93461485623436
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        9.472211188465058,
+        -315.1359290280848,
+        80.88692001515726
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        1.9861107263313116,
+        -327.7797281812855,
+        85.2185701561943
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -5.540288720350064,
+        -306.5245887068845,
+        83.48299213077692
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        7.741170994835654,
+        -317.1436772877397,
+        91.34078926701044
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -2.4134681569763865,
+        -309.17239281033096,
+        94.10104216297215
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        7.731493297179892,
+        -328.59426269140977,
+        83.28471242417858
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        5.699512105249028,
+        -326.90403746990955,
+        84.51590606263886
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -2.6378578271284905,
+        -308.0115502054757,
+        82.59181646787168
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -0.3817050235325128,
+        -312.11992900467925,
+        91.46144140080835
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        1.5474415045968115,
+        -320.19151728166395,
+        87.33249735164374
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        8.396146008053705,
+        -312.86943945665854,
+        80.68958804772632
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        5.801065622868377,
+        -328.4837673413385,
+        86.37432980140004
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -1.8049388158473403,
+        -321.61623855558724,
+        80.70072980659609
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        0.6467790369117852,
+        -308.7445208955588,
+        90.36810289165047
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -2.010416029394766,
+        -307.8849477219964,
+        89.27029784126198
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        7.114021603409597,
+        -318.0717597082202,
+        81.10461422584238
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -9.230022273465282,
+        -310.2658424733242,
+        85.03015171625196
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        0.04178260159357827,
+        -307.9234564389109,
+        92.17288799110347
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        12.535001358884493,
+        -319.94751900487637,
+        83.69005075324792
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        4.02336011389576,
+        -324.3604067214913,
+        85.539409167565
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -9.551358697164176,
+        -326.7246237518619,
+        82.8782038682263
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        11.586599060174983,
+        -308.56472467676565,
+        86.27216577003027
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -10.417030189571662,
+        -313.2185223927825,
+        90.10409997481008
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -7.933239240950143,
+        -314.6167240125937,
+        87.74871461883174
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        3.749383535839444,
+        -309.2631526631939,
+        84.33336000894485
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -5.982378460401455,
+        -308.30759528535816,
+        84.17167277331659
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        12.001465251609348,
+        -321.04305287380987,
+        86.65540157438939
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -1.9138640299513057,
+        -306.96181716181025,
+        82.55349459964003
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        10.008956083978473,
+        -310.9101132423482,
+        81.62093580303124
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        8.803511328976153,
+        -323.23604489024217,
+        91.35870536551305
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -13.57973855833328,
+        -324.94404781481506,
+        87.42659168422506
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -8.209158485270262,
+        -308.64284566905343,
+        81.25526931339287
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -5.61927744775266,
+        -329.4255460612799,
+        80.35893878566866
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        0.9141639157176416,
+        -319.6472711535009,
+        82.16072017281385
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -4.557633611921794,
+        -312.87303549555133,
+        91.43712327503283
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        12.239827777727015,
+        -316.42948780088267,
+        86.11625308172279
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        11.23409283528252,
+        -319.04642586553433,
+        80.39903792627649
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        4.013436355980243,
+        -311.37612451352294,
+        89.6933368252542
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -2.311904368558956,
+        -310.5304078461123,
+        80.98096382410404
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -9.663218518417732,
+        -328.2409897206774,
+        92.24071147569477
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -8.325358767399155,
+        -327.71775064121545,
+        88.9953214023078
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        3.9892411272665873,
+        -326.9336397756046,
+        87.4323222921732
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        11.3673844638795,
+        -325.0880353949666,
+        89.48376126142479
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -4.417137034498179,
+        -321.315188703237,
+        90.1241044226021
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -60.51293964815059,
+        -149.21067012409299,
+        42.889282032563116
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -81.15245759261717,
+        -371.76619198404074,
+        169.87842133629607
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        53.19799197448398,
+        -198.10952515918817,
+        156.13034835107044
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 32% of the path (pos 0.0201662 mm, rot 0.000168171 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 32% of the path (pos 0.0201662 mm, rot 0.000168171 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        278.05921775618657,
+        -256.1331022398806,
+        43.36728886245875
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -226.97694466444435,
+        -309.76773289062345,
+        260.5240429068965
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        0.15464252489207553,
+        -434.45608340908734,
+        255.40001988305667
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        79.25267368792984,
+        -279.82172337400857,
+        233.04377791919043
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 32% of the path (pos 0.0246975 mm, rot 0.000355425 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 32% of the path (pos 0.0246975 mm, rot 0.000355425 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        210.85228274503146,
+        -177.6094818755308,
+        242.1607220408334
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -167.35378553465816,
+        -255.16395977068782,
+        268.68568721803115
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        249.84089569317987,
+        -231.1930170324417,
+        80.55899579575004
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -96.38810330279519,
+        -308.1641941765139,
+        270.8603722505821
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 56% of the path (pos 0.437026 mm, rot 0.00222023 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 56% of the path (pos 0.437026 mm, rot 0.00222023 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        -247.56899218794305,
+        -305.6086420756256,
+        195.62115360489236
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -189.88210807130721,
+        -467.0100278638277,
+        159.364493991756
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -79.68055380895356,
+        -287.5368152568996,
+        91.18310822715014
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -80.77440828779385,
+        -410.89008087860134,
+        248.1670598928566
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 64% of the path (pos 1.87096 mm, rot 0.0108044 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 64% of the path (pos 1.87096 mm, rot 0.0108044 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        -105.7382046487089,
+        -457.03660878828,
+        21.580414980679848
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "ok",
+      "extra": true,
+      "goal": [
+        129.04116610701453,
+        -296.7938307428461,
+        38.58494916638735
+      ],
+      "error_mm": 6.502600057783334e-05,
+      "rotation_rad": 1.6560555851383188e-08
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        16.141823909962596,
+        -84.94555790184282,
+        111.51954593075362
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        41.65662594874676,
+        -281.92617523694656,
+        66.82705101369463
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 45% of the path (pos 0.99009 mm, rot 0.00510548 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 45% of the path (pos 0.99009 mm, rot 0.00510548 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        -203.39587081628557,
+        -459.66812582485807,
+        100.90522334222072
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -69.72456621494915,
+        -136.92015804877613,
+        301.49891212323814
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "ok",
+      "extra": true,
+      "goal": [
+        146.3704624490174,
+        -223.80340093292716,
+        97.68989958817183
+      ],
+      "error_mm": 1.0120207849150588e-05,
+      "rotation_rad": 2.134744018711235e-09
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -119.50358802970689,
+        -407.58361210520053,
+        306.12863702128027
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 62% of the path (pos 0.325769 mm, rot 0.00166487 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 62% of the path (pos 0.325769 mm, rot 0.00166487 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        59.140120790926936,
+        -397.7562531001992,
+        141.0649093345598
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -183.37431690579547,
+        -197.80808343388526,
+        247.5780610470083
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        199.6821438903345,
+        -284.9001388544492,
+        149.0494535653271
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -41.17809956503535,
+        -350.8824892663283,
+        222.28746342924214
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 29% of the path (pos 0.366819 mm, rot 0.00186934 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 29% of the path (pos 0.366819 mm, rot 0.00186934 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        46.31153524336437,
+        -452.99562057617504,
+        253.78006839950845
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -128.4472876578274,
+        -235.06746150071146,
+        231.2687861634257
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -210.008566517804,
+        -359.25227930548226,
+        285.71675941448507
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -63.2646625478084,
+        -445.12592186426787,
+        54.39226687371075
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 93% of the path (pos 0.094904 mm, rot 0.00117173 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 93% of the path (pos 0.094904 mm, rot 0.00117173 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        -223.6592074047017,
+        -78.01768457740067,
+        126.54047172025108
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        89.71021384679146,
+        -366.45980752738575,
+        249.56513472640034
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        147.26057748971257,
+        -143.47084803433114,
+        21.504126827385228
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -195.1724151378608,
+        -438.0717975500704,
+        257.9612954342517
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 60% of the path (pos 0.556215 mm, rot 0.0028665 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 60% of the path (pos 0.556215 mm, rot 0.0028665 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        167.95155635138934,
+        -409.49182476801946,
+        106.57541160098002
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        219.9126863264168,
+        -441.2502903252369,
+        90.72766197289704
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        236.4534844832105,
+        -306.9074908840179,
+        63.4351695001237
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        79.99431329280236,
+        -392.2812896984287,
+        50.65854096258404
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -121.73610239941769,
+        -258.02575987631457,
+        147.66229498085366
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -187.22574335526065,
+        -325.8008804080592,
+        300.76760950545486
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        253.61309920425268,
+        -167.86410929393094,
+        242.98389265110575
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        87.52556836518329,
+        -420.7283893187574,
+        170.84189979045172
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -163.12187237908051,
+        -142.49403906080968,
+        120.15369653686281
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        244.9609234796965,
+        -117.79856312314067,
+        149.03106985382314
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -142.4913338305334,
+        -93.77210284121529,
+        256.30746650272283
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -165.64466648005273,
+        -232.698976840861,
+        65.11148265869002
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 47% of the path (pos 0.42833 mm, rot 0.00216333 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 47% of the path (pos 0.42833 mm, rot 0.00216333 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        127.24940243490713,
+        -171.38648225136598,
+        292.60027556477644
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        226.92000019160267,
+        -149.70723880552532,
+        110.09727560176617
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        268.37541125532863,
+        -244.5359448215042,
+        96.85741620707975
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -88.69795495355737,
+        -302.8226102507454,
+        166.2220022569661
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 38% of the path (pos 0.787141 mm, rot 0.00399743 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 38% of the path (pos 0.787141 mm, rot 0.00399743 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        128.32904772982505,
+        -341.14495182730224,
+        269.3964031429116
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -17.068936841656843,
+        -311.73456278344736,
+        214.97477416786236
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        47.91233584677906,
+        -448.5256310965084,
+        166.12457884441636
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -237.9087256683571,
+        -202.28051325605367,
+        151.6575847179456
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 35% of the path (pos 0.0295912 mm, rot 0.000257028 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 35% of the path (pos 0.0295912 mm, rot 0.000257028 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        231.48278014926416,
+        -245.21593033383374,
+        71.64721425999464
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        68.73965021888102,
+        -316.6656255456824,
+        239.15551919941
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -205.82289277333567,
+        -269.4607430480129,
+        233.38143051158553
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -225.2176596925301,
+        -460.31160282293297,
+        312.4701745188311
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 97% of the path (pos 0.38211 mm, rot 0.00192851 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 97% of the path (pos 0.38211 mm, rot 0.00192851 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        40.280750436021385,
+        -239.09624800672228,
+        184.17916477781696
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "ok",
+      "extra": true,
+      "goal": [
+        77.13727651950127,
+        -298.1146958570311,
+        153.7103572809943
+      ],
+      "error_mm": 2.2276457711077967e-05,
+      "rotation_rad": 4.667169381942821e-09
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        9.011681910012609,
+        -438.1254920874786,
+        99.09707415968924
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -125.54316927979222,
+        -230.18803931237414,
+        256.3670092291502
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 30% of the path (pos 0.41407 mm, rot 0.002106 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 30% of the path (pos 0.41407 mm, rot 0.002106 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        -67.30554625618387,
+        -411.68982590044925,
+        280.89241810239776
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -30.57606270705444,
+        -452.7294426895221,
+        95.07911842646378
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -182.19024618105496,
+        -100.79619355247428,
+        135.3696902586613
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        184.487793600651,
+        -413.09015100267095,
+        142.7730333839224
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: joint speed limits exceeded even after slowing down (near a singularity?)",
+      "new": "MoveL: joint speed limits exceeded even after slowing down (near a singularity?)",
+      "extra": false,
+      "goal": [
+        128.59380587758352,
+        -336.60770338697375,
+        114.51045011496996
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        178.56211293651373,
+        -448.0354215793825,
+        283.6069601658238
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        215.87776746521013,
+        -303.58697224085313,
+        23.690903166000304
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "ok",
+      "extra": true,
+      "goal": [
+        79.87980367371652,
+        -329.4249159613192,
+        133.74580838579328
+      ],
+      "error_mm": 2.5696045203312735e-05,
+      "rotation_rad": 5.452816672552851e-09
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 33% of the path (pos 0.0314519 mm, rot 0.000535042 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 33% of the path (pos 0.0314519 mm, rot 0.000535042 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        197.25157823410424,
+        -212.90262276395006,
+        257.1585282160561
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -53.8762965753675,
+        -301.17819207378494,
+        98.5673871535589
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -61.90350982692611,
+        -302.0699416831272,
+        95.85406991183878
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -53.7810751360138,
+        -305.31032742708226,
+        100.51784885855899
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -62.24641993027386,
+        -293.7099468123847,
+        95.23624008827339
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -61.302815504709514,
+        -309.13270536906475,
+        100.0090331166236
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -66.34798174012184,
+        -312.64459081566895,
+        90.73395972993737
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -78.68176560017483,
+        -292.93207089644915,
+        97.57813133727872
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -77.47445800228614,
+        -297.4015700123957,
+        92.13067331667752
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -61.7274180782787,
+        -313.6212267517085,
+        94.85119298195275
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -68.94264494923922,
+        -299.5233591100692,
+        92.43121792073094
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -83.07653992006354,
+        -295.38936389959304,
+        90.38620758635803
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -75.28742483363106,
+        -304.6073167555972,
+        99.29740380568025
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -79.67458202933813,
+        -306.00902414506646,
+        99.57385962196201
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -54.54796846986032,
+        -295.63630338980926,
+        100.39667610585745
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -64.37095377110177,
+        -314.19515063077176,
+        90.7246431890736
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -65.97616989032325,
+        -299.8511347272567,
+        98.28693218136914
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -64.07897427618335,
+        -314.7906199743475,
+        97.87561537159976
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -71.20231849082381,
+        -310.5751030573036,
+        88.2391136698185
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -55.47081107458678,
+        -305.44127809748716,
+        98.14631421483814
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -79.0144829532225,
+        -305.6495587187471,
+        87.51899278449012
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -58.01029687302611,
+        -292.1507519005684,
+        90.15399570400825
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -60.76845094808819,
+        -291.3290145356009,
+        99.44485708706726
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -78.04278097223951,
+        -291.98590059796925,
+        87.71281116383301
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -78.01468474097291,
+        -294.8865246976999,
+        99.01722648805314
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -77.44042126276662,
+        -299.39460003572003,
+        98.92616359862964
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -67.25662400622656,
+        -308.08466551199996,
+        94.29158622626045
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -79.18758756622908,
+        -305.7613144945306,
+        98.87044700933957
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -67.40443307883413,
+        -298.81287337256526,
+        87.62045586660064
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -71.6726438940576,
+        -313.3537419106793,
+        88.23137773287907
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -74.2548039306505,
+        -308.2925520176044,
+        91.2863007890803
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -71.1276527146407,
+        -307.9050456039829,
+        92.49947374141506
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -69.88316766959593,
+        -306.4843720283032,
+        88.10323457836162
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -79.94422878038532,
+        -299.44119858806107,
+        96.71481310004407
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -65.99251707056128,
+        -295.98669702858695,
+        92.16603662991014
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -64.43352986460219,
+        -299.15371547160436,
+        98.11219161590415
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -76.18739454350343,
+        -312.84744836009344,
+        93.2101672831237
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -82.76795473072593,
+        -313.0678075509059,
+        94.33131417343093
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -72.98015464448437,
+        -307.28972490403277,
+        92.82711800812237
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -69.78745239771193,
+        -304.0663571876056,
+        96.57770370068651
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -62.575881706305594,
+        -306.67770846111296,
+        87.82944069316972
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -73.3682382307781,
+        -292.75202742878497,
+        99.54532912294303
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -66.64728019890595,
+        -291.41500932220424,
+        96.36574987698255
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -78.52332291922181,
+        -299.9152712780055,
+        96.08318884095041
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -79.66942321001376,
+        -294.8829559872475,
+        94.91548376399535
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -76.229055867578,
+        -309.45038547258883,
+        98.69605905776973
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -55.796707383449345,
+        -297.4935662176497,
+        99.8721966596159
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -76.0238086490014,
+        -300.2103466147579,
+        99.52104562456135
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -71.02160107235272,
+        -304.1083683138259,
+        99.14660761326094
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -81.95505587168175,
+        -296.2195608436244,
+        91.89285938634409
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -59.77243407225517,
+        -299.5627951572955,
+        98.08854397711133
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -79.44035193106632,
+        -308.51092303814414,
+        91.79391708779629
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -76.3110929747916,
+        -307.10526084386447,
+        97.40115704585054
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -77.12169287800211,
+        -306.42764334772016,
+        98.2241002088629
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -57.76167374909015,
+        -292.3009890584884,
+        93.81873427138817
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -65.84025430569577,
+        -311.2228144332136,
+        96.85727111964506
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -57.24024512974143,
+        -309.01946705532384,
+        95.7911613492919
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -58.40147234154533,
+        -314.6670568824416,
+        89.3797401055291
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -54.54478583281204,
+        -312.68282503674567,
+        90.31682413956239
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -60.6572922426196,
+        -307.0359550972518,
+        90.299202281578
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -57.9636436458746,
+        -307.4252392687057,
+        96.69110772225027
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -57.04464996680541,
+        -312.92146406746554,
+        89.24515758213431
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -75.68163105705405,
+        -307.3379389017657,
+        96.8817723406962
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -55.07620997192717,
+        -313.84879146659375,
+        93.32916257304511
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -57.64859440243031,
+        -308.14469419566535,
+        90.9996662552278
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -75.4609390915667,
+        -308.9409273919222,
+        93.24219021744692
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -82.215462280628,
+        -305.6174638481721,
+        91.56563850992177
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -70.22977717412829,
+        -309.8071359816944,
+        89.46756159865909
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -77.30261248614259,
+        -296.00241525176034,
+        87.91832866383747
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -66.75771213354005,
+        -291.89244433549396,
+        89.7765481533134
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -70.42309229273545,
+        -308.50124065082923,
+        95.60238661065267
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -66.44872500388738,
+        -291.7177100630672,
+        99.12220535512415
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -76.75018800695143,
+        -307.3211302506839,
+        93.69802388716094
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -76.26278308503996,
+        -297.4828376090697,
+        88.89775261387813
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -74.84775609291536,
+        -302.57008387989015,
+        97.27356616806185
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -57.73782994830447,
+        -293.1067231373517,
+        88.2784968779176
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -71.86617422063887,
+        -301.3158994443366,
+        99.76667494803817
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -65.57021832886444,
+        -297.03138406330805,
+        90.81840099857902
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -79.99823535010479,
+        -295.74848800996267,
+        94.35341162173326
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -72.4243495479202,
+        -305.5843674539108,
+        94.73762774564585
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -80.42484440845107,
+        -303.57176475977565,
+        100.5605672151466
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -68.16777662101484,
+        -291.3591519083821,
+        96.93012442549959
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -56.373019093351544,
+        -292.0455613207852,
+        98.95124146155231
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -78.68202411628832,
+        -294.42073513135705,
+        99.94204966896761
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -80.03192159544179,
+        -308.27157322485397,
+        93.780904914508
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -62.932812970578745,
+        -298.3910140949901,
+        95.64539686613558
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -66.79716807706302,
+        -312.8004860141278,
+        95.32329775272962
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -62.49912604202402,
+        -296.2734799640979,
+        96.04208884185564
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -68.39440776973375,
+        -308.9878297248447,
+        95.52028826979586
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -56.01876615449841,
+        -300.2145487286821,
+        96.4557745680386
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -62.30738707695049,
+        -293.46745029755056,
+        100.98106005730517
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -74.76733539915507,
+        -301.6695636977231,
+        90.58334588300359
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -62.82080292650758,
+        -306.493570507963,
+        96.7425325973058
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -75.37788647829478,
+        -293.66371587787194,
+        96.65399891318515
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -61.27622590595902,
+        -306.818967381634,
+        95.02374187186777
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -58.9719812932465,
+        -301.34853908922776,
+        97.92076469813844
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -73.41225190171548,
+        -313.73033108873915,
+        96.35182600341697
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -313.4814731454553,
+        -58.69436648415609,
+        118.8962709453987
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -57.28375700122835,
+        -155.49332595744008,
+        109.33142732218275
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        171.6358419676447,
+        -320.0068840256555,
+        62.4840633413631
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 67% of the path (pos 0.392387 mm, rot 0.00201105 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 67% of the path (pos 0.392387 mm, rot 0.00201105 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        -314.3033335066016,
+        -230.58058718071408,
+        169.95823330249817
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -131.19737907822642,
+        -193.4828234729714,
+        59.07293518836832
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -329.8223342351309,
+        -252.43465293290342,
+        83.27166569513005
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        116.0181136266502,
+        -164.69388492607766,
+        248.3998676007314
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 33% of the path (pos 0.38615 mm, rot 0.00196032 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 33% of the path (pos 0.38615 mm, rot 0.00196032 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        55.84223627586259,
+        -392.6258683330128,
+        261.43891919547224
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -119.65434428851927,
+        -70.40436895287826,
+        52.36110007276238
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -108.06336907907766,
+        -276.63877413262304,
+        127.10705521802007
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -145.4006124975133,
+        -168.65784606492147,
+        134.96008504415556
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -2.875663534969803,
+        -336.2433069853951,
+        118.30951401003006
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -336.2825411365923,
+        -407.8372972616575,
+        185.23585338170585
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -23.70922414759388,
+        -70.9072324713855,
+        25.469521097701026
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        102.01431573880168,
+        -136.68147199630118,
+        63.0054544607235
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 57% of the path (pos 0.259553 mm, rot 0.0013301 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 57% of the path (pos 0.259553 mm, rot 0.0013301 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        147.7734637631427,
+        -431.7938696684852,
+        109.23608675791061
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        192.41083352396498,
+        -110.73987910874683,
+        241.1494471688667
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        0.857904970683677,
+        -93.35319275230319,
+        213.2971032198281
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -87.40045858608767,
+        -165.37111981394955,
+        43.45091548935978
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -32.11342516113157,
+        -389.9743752671997,
+        73.22376625660512
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        73.53070390006974,
+        -201.32979351143697,
+        190.90410105720437
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        9.765467291686292,
+        -124.29808696212137,
+        40.570297398498354
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -91.13110913795886,
+        -108.67892035218688,
+        116.45631841421694
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 40% of the path (pos 0.373869 mm, rot 0.00189312 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 40% of the path (pos 0.373869 mm, rot 0.00189312 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        7.226945102541038,
+        -301.2505358304969,
+        270.62240527058486
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -150.6317748647724,
+        -359.13175119081683,
+        73.93562094843807
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -92.11672571560338,
+        -66.68821538979739,
+        282.80907588337976
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        106.7836808095706,
+        -421.34462695751233,
+        57.10554428719634
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -9.754049905758784,
+        -286.91877037698345,
+        74.9456216270201
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -144.45578199445163,
+        -95.19669402659818,
+        295.6275040367169
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -297.4280365880192,
+        -358.48875406997905,
+        178.51261132334076
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        138.73578290465275,
+        -158.22119882317602,
+        222.9195859059838
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 32% of the path (pos 0.855842 mm, rot 0.00434704 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 32% of the path (pos 0.855842 mm, rot 0.00434704 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        -112.32306668877354,
+        -383.0833146166319,
+        263.14504570377323
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        154.0172172531827,
+        -88.50700344694548,
+        250.90324960461038
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -177.83468962604175,
+        -240.242730916632,
+        266.66854215703364
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        103.26852057317757,
+        -186.33423513945476,
+        219.89717769087764
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 39% of the path (pos 0.291694 mm, rot 0.00147266 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 39% of the path (pos 0.291694 mm, rot 0.00147266 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        -2.632612460589428,
+        -174.82012336729272,
+        311.50876734864283
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -261.99687151758326,
+        -442.1605993368561,
+        303.4140014088324
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        134.67893637252573,
+        -382.46161807995975,
+        167.40501950016372
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -16.839658527215768,
+        -235.3963787032981,
+        95.66970734045502
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -33.662724798108776,
+        -100.93024349827462,
+        95.46571437839069
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        159.96517306987897,
+        -445.68754490448373,
+        25.8157841040015
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        104.39295806491282,
+        -388.49722804706215,
+        206.73455489605925
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        5.071192407974905,
+        -57.91940548183561,
+        210.6175574795434
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        153.8267638451293,
+        -371.4001604082003,
+        35.93590562354108
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -103.35218188540881,
+        -212.459463789308,
+        127.24090851582304
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        150.5893386433734,
+        -112.17395555695094,
+        169.56188602669823
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -239.5272481375564,
+        -417.7513643449538,
+        107.46122015268345
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        13.344054726289855,
+        -326.72923954469763,
+        126.16059667940968
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        56.971841554459374,
+        -415.04342984066335,
+        114.67146911908871
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -55.03914375218705,
+        -63.213728746165174,
+        274.59438885873277
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        133.54528603761057,
+        -446.3601500580635,
+        102.8623817156062
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -52.721151284340884,
+        -179.80140327753614,
+        117.31672808902111
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        165.76815078944654,
+        -391.86758968066886,
+        167.06088312467972
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -226.85703647382422,
+        -445.5768137627654,
+        265.3347609285952
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        133.7386738446462,
+        -448.31976046070463,
+        124.79717842470842
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -99.1642648142657,
+        -66.57779113756874,
+        107.16157254761933
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -195.32549485268981,
+        -385.32329613905705,
+        244.70236370338256
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -24.188007832244047,
+        -343.4334951968722,
+        265.3263728874871
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -112.7013978810818,
+        -341.797769325019,
+        235.87579472461107
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 55% of the path (pos 0.429348 mm, rot 0.00216831 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 55% of the path (pos 0.429348 mm, rot 0.00216831 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        3.3213426331845,
+        -225.8085945330431,
+        245.03998889614547
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -171.88890340418334,
+        -188.96528309193187,
+        117.71784258544038
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -204.03893210055466,
+        -383.78865751635,
+        71.8515770318161
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -284.45086453272853,
+        -352.5667837186187,
+        130.153110667508
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 88% of the path (pos 0.243863 mm, rot 0.00154879 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 88% of the path (pos 0.243863 mm, rot 0.00154879 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        -347.5941126290766,
+        -233.08554810412244,
+        70.79176604673881
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        137.41385176401687,
+        -388.45741409245704,
+        123.05024333352088
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        16.264903712198247,
+        -269.8978257539155,
+        167.57512759987125
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -223.28021547144203,
+        -96.7460564091543,
+        314.7204223323793
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 34% of the path (pos 0.544857 mm, rot 0.0027687 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 34% of the path (pos 0.544857 mm, rot 0.0027687 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        73.36094192491132,
+        -416.49192542299534,
+        240.75699781542278
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -153.31532436798324,
+        -281.7484008428928,
+        176.2573819408373
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        177.8562393852295,
+        -107.06392576328747,
+        256.9031218805191
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        106.4420981942373,
+        -260.9791016877131,
+        105.88289696160686
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        71.00295178687074,
+        -159.0220699725271,
+        30.79703548512078
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -49.24306670352715,
+        -325.98341822023275,
+        152.04271056612308
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -66.29127747674868,
+        -325.0185694299352,
+        152.72234490880217
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -54.388695280199464,
+        -322.2499311311106,
+        156.28226648050057
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -48.23322183273908,
+        -328.3884667431409,
+        150.25237727887426
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -65.49152236908853,
+        -324.59024242138315,
+        150.7890479730619
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -46.083172873259024,
+        -326.9110299742293,
+        148.72594911576684
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -63.753124128791946,
+        -311.67498634805605,
+        145.70961774290586
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -50.890599083958385,
+        -321.55915837022997,
+        148.16696498344197
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -66.9886349953449,
+        -312.86732395849094,
+        145.54310053643016
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -71.62697738134821,
+        -325.19329663367097,
+        157.2507976879049
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -63.35885449810671,
+        -313.10548189329955,
+        145.20791864111516
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -56.311272106366204,
+        -329.733085034671,
+        144.1586534786216
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -57.80319917942781,
+        -309.74992314354506,
+        156.82457149113552
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -55.02615397676353,
+        -317.9051249569142,
+        149.45554274535067
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -44.571663637079524,
+        -322.57774648174285,
+        155.30072383109297
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -55.14750122317411,
+        -312.11961223433616,
+        151.54366363718046
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -66.5277642554513,
+        -324.596546227788,
+        154.66406363617287
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -67.32949855316875,
+        -321.53537638755415,
+        145.7493617226799
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -63.603988927400756,
+        -320.8014745501011,
+        147.23249653022003
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -60.19927195909863,
+        -316.3064608735383,
+        147.13102656792935
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -47.68214723818865,
+        -322.2962294316892,
+        155.7522643701911
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -53.11147436571098,
+        -311.070286964285,
+        143.5991854054811
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -60.05776902790154,
+        -331.5005864514936,
+        148.39213314316143
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -57.37746468362969,
+        -318.47277706676033,
+        151.741428292621
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -48.3356162218154,
+        -329.4835513446638,
+        151.0526104972807
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -44.36899919145473,
+        -329.7946998157138,
+        155.80144586450018
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -65.00031039259666,
+        -310.54522407293337,
+        151.26423843943246
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -71.81364070158307,
+        -318.80010761395226,
+        150.6881980174704
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -61.17859458314329,
+        -331.3641197413683,
+        151.08710293343725
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -71.87302098805257,
+        -332.9040602970678,
+        156.3047306994983
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -50.2843004841385,
+        -314.2042630913315,
+        154.62402166345996
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -49.31731041705221,
+        -311.10845932683145,
+        152.91541604428204
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -71.913197277313,
+        -310.7450858798326,
+        146.88546185932694
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -43.20766603320292,
+        -316.06547298461305,
+        148.81855730294728
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -65.50762780549562,
+        -313.5013441900521,
+        145.46424044339182
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -51.8286783802631,
+        -331.9162523029544,
+        150.8409091024028
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -65.93217868372963,
+        -314.8773119290699,
+        149.6754101445321
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -50.79955956346537,
+        -333.52463980365474,
+        153.45864162060982
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -56.345551074664705,
+        -319.1768122104753,
+        146.002683323511
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -71.79152937161463,
+        -327.41912139753083,
+        157.40634152485185
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -71.39180223617865,
+        -318.70066471489196,
+        150.5119151617154
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -62.16337652751088,
+        -331.17564926030155,
+        154.18449578662916
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -70.86149541956411,
+        -326.1766610792834,
+        148.76889636327968
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -43.09049523329641,
+        -327.9288759114822,
+        149.65192400034462
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -50.88145670354439,
+        -318.34079862540835,
+        147.26484842366503
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -52.30632996668179,
+        -314.67361801221426,
+        146.1972183025813
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -55.92648540028073,
+        -322.17797302650297,
+        145.6729621238682
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -52.96384972706631,
+        -318.1353499958618,
+        154.2620896088336
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -67.07267179334231,
+        -332.5027470410708,
+        148.11526729113675
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -50.87766268646999,
+        -324.0775338212722,
+        154.64070875433555
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -66.89858853772346,
+        -317.76808563913096,
+        146.34940496080083
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -46.80667032948694,
+        -310.26683027386275,
+        144.45591427834663
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -56.43421864524665,
+        -327.4305643472918,
+        157.37421643608533
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -51.09241875141772,
+        -317.4925055155115,
+        154.3070331069616
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -67.43193609907225,
+        -322.218633729736,
+        150.36003655735183
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -54.022220868381226,
+        -318.8406213596135,
+        156.35678838505729
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -48.13591999787154,
+        -333.32172400860935,
+        152.45864940401228
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -54.23799298825738,
+        -322.8287806505187,
+        147.3355215948843
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -66.5697598503179,
+        -317.51079419381875,
+        150.12364377758712
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -70.51696769332727,
+        -330.07653526487576,
+        153.51799768721432
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -48.93263081996682,
+        -313.04789166202806,
+        147.50925236540036
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -60.80138326676742,
+        -331.13352784257484,
+        146.91850263467813
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -69.99908928466986,
+        -310.0556201341406,
+        153.38788499154103
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -64.03626363290718,
+        -331.38531468023297,
+        144.97044993985864
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -60.497944494010774,
+        -312.5177691317608,
+        146.71017142147767
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -50.04391247873238,
+        -328.8781587314048,
+        149.72836626668635
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -47.335624121102825,
+        -317.7237793073892,
+        146.86289127319017
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -54.33836298803907,
+        -322.90524069492324,
+        146.7341536745859
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -57.32031659605101,
+        -327.0209096247407,
+        152.55496461137213
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -43.40826802682422,
+        -328.03115826775024,
+        147.77884234370904
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -65.33278581118627,
+        -329.44792659988735,
+        143.8226671332634
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -68.97877057247054,
+        -327.74205834933394,
+        148.5454878960194
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -47.8141629708134,
+        -316.8570740681604,
+        150.26834452398126
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -63.85929693116356,
+        -330.7350674267636,
+        149.01412092918147
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -63.907734692092625,
+        -327.39785679699486,
+        153.3567360647928
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -57.33922742772881,
+        -316.64989469188697,
+        154.66562127359015
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -53.39677813830228,
+        -330.8379668124133,
+        148.40791236251644
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -67.06704436446388,
+        -321.7956973786312,
+        148.33656828059154
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -64.27991355843463,
+        -318.96842728943665,
+        155.32925123767708
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -66.90752191641333,
+        -312.94945533966444,
+        151.34366609913565
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -62.89691784233148,
+        -326.2415413768842,
+        147.91334518973707
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -65.17663227876086,
+        -319.4179300526182,
+        156.5050208725348
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -55.68213003705806,
+        -330.62628280293313,
+        143.83012415868066
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -69.35476777428926,
+        -321.1388824265259,
+        146.9181014063473
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -54.82096623382979,
+        -328.70553392344715,
+        152.05376074005255
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -63.62087518311695,
+        -325.75405959896614,
+        153.4775574616625
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -50.46098788674105,
+        -313.7370438753701,
+        148.6787031704548
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -52.379980588763274,
+        -311.0923650213427,
+        153.23016738213602
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -60.67790082939882,
+        -314.7023636317634,
+        144.27175454501568
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -71.08379165457104,
+        -321.00157029256496,
+        145.60550168490155
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -46.468868608519664,
+        -329.072545190688,
+        155.5129100351809
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -45.8053501420004,
+        -322.25564834648185,
+        150.88818476044602
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -48.733685872445264,
+        -317.7537658732424,
+        153.2147258391712
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -54.026650818852495,
+        -329.6763438608765,
+        147.6780798973641
+      ]
+    },
+    {
+      "group": "near",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -71.66080517689126,
+        -323.29849873034266,
+        151.16870914972037
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -71.50446489911859,
+        -317.9284191084312,
+        156.49513517361189
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -302.3495725025176,
+        -83.74302946527851,
+        75.62262084700737
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -153.05518128538174,
+        -216.74574163319045,
+        284.30097237748197
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        168.99036739244565,
+        -222.5691039143719,
+        310.40276681721537
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "bad FK samples",
+      "new": "bad FK samples",
+      "extra": false,
+      "goal": [
+        147.813244015332,
+        -369.1243100585574,
+        334.4113821467522
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -39.87773478895442,
+        -269.2102989453696,
+        327.0429718195899
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -199.44511292077564,
+        -245.50318348715973,
+        189.37633165888758
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -113.31293867357091,
+        -193.65935436455095,
+        207.03909028503722
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        201.24342554377395,
+        -464.0324492171109,
+        124.11028033259078
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -85.72702855657653,
+        -225.25244347844682,
+        265.07175340562833
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -329.69227508875184,
+        -136.49962536930607,
+        167.49975115139387
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -283.77545311170996,
+        -419.77416677114024,
+        294.33163674097557
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        111.62571898093145,
+        -366.21006858100327,
+        122.84835542735921
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        174.49998376404926,
+        -101.71126266858249,
+        295.3926283164789
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -7.135244123012178,
+        -471.4033996794003,
+        82.85686751948242
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -280.68912345622647,
+        -223.1957881565539,
+        143.46110409456722
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 65% of the path (pos 0.41853 mm, rot 0.00202364 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 65% of the path (pos 0.41853 mm, rot 0.00202364 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        -3.9333889058790277,
+        -377.3693171207328,
+        360.6926361542615
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -58.219694673657955,
+        -403.3179773092905,
+        181.32269099192146
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -305.9745713404934,
+        -291.23782090440795,
+        184.66886025248309
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -287.7770393885503,
+        -178.69926288411804,
+        166.16397014860428
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -249.09202055411686,
+        -414.80001046683446,
+        80.81920256823668
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -18.21944502129582,
+        -267.82932298072365,
+        112.8918390503847
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -34.89791031154695,
+        -120.35902116897887,
+        79.58515079805268
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -238.95413340749974,
+        -213.8055472260295,
+        128.35954542392057
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 86% of the path (pos 0.247117 mm, rot 0.00120558 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 86% of the path (pos 0.247117 mm, rot 0.00120558 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        -49.68110794810618,
+        -419.8064341844247,
+        308.51643607541575
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        213.38216149271923,
+        -457.04030045464583,
+        266.60130399816455
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -13.640512494733564,
+        -405.4202313166716,
+        222.10490765128318
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -277.4720192565079,
+        -207.2556559344864,
+        364.2096541567086
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -64.85697379587644,
+        -352.08459735981523,
+        227.0019394076735
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -257.38268414614373,
+        -387.1515927473256,
+        234.93595993137953
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -325.93075548079,
+        -386.29439476123537,
+        369.9768169918823
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -137.78834376313443,
+        -456.1040226223831,
+        358.94813303386576
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -278.95706101714154,
+        -301.9539449199971,
+        91.19987622274715
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -90.06911247429548,
+        -403.6980816127895,
+        303.8143799308271
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        214.12803165379833,
+        -77.61386723619646,
+        222.68828992121536
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        126.67354749078177,
+        -422.22726775828494,
+        318.7130577299324
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -156.62089267066352,
+        -264.0539501618244,
+        203.75279596373827
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        41.70686006307792,
+        -436.26877465915635,
+        221.09854050097593
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -36.376893189056034,
+        -351.51418976262386,
+        201.0151594705731
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -244.97782522725743,
+        -269.1463777253692,
+        158.9171942985779
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        168.36158397609034,
+        -350.6308886890379,
+        176.31411450215558
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -195.39879399186708,
+        -429.2009475134314,
+        331.0455530767998
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        81.42794296547865,
+        -104.4454257949057,
+        304.1900755447423
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -54.99466145175742,
+        -95.99140192613109,
+        132.14141426300554
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        133.9522232760805,
+        -364.6173050557884,
+        153.98309832904656
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -69.8459319266654,
+        -103.57929626911053,
+        295.5586296842986
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "转场路径未通过校验",
+      "new": "转场路径未通过校验",
+      "extra": false,
+      "goal": [
+        11.315763959784213,
+        -200.6616986662916,
+        321.95309525727447
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -166.47411018972556,
+        -160.8514650955307,
+        349.1744669717631
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        88.05560825366496,
+        -387.72946884001067,
+        114.88435634286522
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -15.84133589291796,
+        -276.8409015894521,
+        76.10914335482583
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -167.99167552402938,
+        -413.8698565802639,
+        221.72452032259412
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        180.00155031943314,
+        -457.36474972490237,
+        289.0644318411962
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 98% of the path (pos 0.255485 mm, rot 5.0876e-05 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 98% of the path (pos 0.255485 mm, rot 5.0876e-05 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        -333.0737838163385,
+        -311.70018305215666,
+        277.5119434031751
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -254.4580645439097,
+        -87.56168507365544,
+        299.8280098912928
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        198.78527081968318,
+        -168.82864073276974,
+        277.83588093607966
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        53.754977296123535,
+        -289.6884993813202,
+        190.0452601289895
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "超过单段运动时长范围",
+      "new": "超过单段运动时长范围",
+      "extra": false,
+      "goal": [
+        172.10888118193233,
+        -311.71518187546076,
+        318.60270043388306
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -207.482770022884,
+        -220.93661096447983,
+        225.71117899623522
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        138.40764565284965,
+        -212.9665936078098,
+        357.7514479895977
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        191.19383974733617,
+        -447.2557994123639,
+        276.6924155211183
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 81% of the path (pos 0.577439 mm, rot 0.00279969 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 81% of the path (pos 0.577439 mm, rot 0.00279969 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        -78.3643480995496,
+        -430.28716372785516,
+        316.622136814953
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -22.490116553601602,
+        -213.97230678448892,
+        164.25066081232376
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -218.74281664075295,
+        -390.70753588886237,
+        119.90504587036689
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        181.431270413332,
+        -243.5038642522849,
+        319.63381482344687
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        37.96906629466063,
+        -352.90362254888953,
+        87.06766525190329
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -205.3238224742074,
+        -471.08222649821494,
+        192.00261887279285
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -238.26048574679666,
+        -209.49040776890516,
+        341.7331272711507
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -115.55316100364571,
+        -147.57082487052,
+        244.8532612989399
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -320.382630235962,
+        -152.30343159669334,
+        206.6963630714834
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -311.59816402474036,
+        -449.7212347877703,
+        346.6376568715069
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "ok",
+      "new": "ok",
+      "extra": false,
+      "goal": [
+        -146.61981833228612,
+        -187.44159913058553,
+        161.43570074016586
+      ]
+    },
+    {
+      "group": "boundary",
+      "old": "无可达转场构型",
+      "new": "无可达转场构型",
+      "extra": false,
+      "goal": [
+        -248.2813108030819,
+        -98.82082126505978,
+        254.4125101034706
+      ]
+    },
+    {
+      "group": "linear",
+      "old": "MoveL: IK failed at 52% of the path (pos 0.0216765 mm, rot 0.00012061 rad); target unreachable along a straight line or at a joint limit",
+      "new": "MoveL: IK failed at 52% of the path (pos 0.0216765 mm, rot 0.00012061 rad); target unreachable along a straight line or at a joint limit",
+      "extra": false,
+      "goal": [
+        -71.09763766254326,
+        -141.20732109519287,
+        346.6763279994559
+      ]
+    }
+  ]
+}
