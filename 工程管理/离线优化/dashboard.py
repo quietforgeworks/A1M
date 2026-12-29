@@ -35,8 +35,14 @@ def build():
     flow=root/'验证/流程优化'
     data['flow']=json.loads((flow/'可达性.json').read_text())['summary']
     data['screen']=json.loads((flow/'历史筛查.json').read_text())
+    fusion=root/'验证/融合滤波'
+    kf=json.loads((fusion/'数据.json').read_text())
+    obs=[json.loads(line) for line in (fusion/'正常插入仿真.jsonl').read_text().splitlines()]
+    kf['sim']={k:[r[k][0] for r in obs if r['event']=='kalman_relative' and r['source']=='near_pair'] for k in ('raw','filtered')}
+    kf['sim']['unit']='mm'
+    data['kalman']=kf
     encoded=json.dumps(data,separators=(',',':'),ensure_ascii=False,allow_nan=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
-    html=(here/'index.html').read_text().replace('/*PAYLOAD*/',encoded)
+    html=(here/'index.html').read_text().replace('/*PAYLOAD*/',encoded).replace('/*FUSION*/',(here.parent/'融合滤波/panel.js').read_text())
     tmp=root/'.诊断.tmp'
     tmp.write_text(html)
     tmp.replace(root/'离线诊断.html')

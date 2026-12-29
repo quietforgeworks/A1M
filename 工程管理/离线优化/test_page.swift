@@ -36,11 +36,18 @@ import WebKit
                     let failed=false;
                     try{parseFile('abc','broken')}catch{failed=true}
                     check(failed,'invalid log');
+                    switchPage('fusion');
+                    document.querySelector('[data-part="jump"]').click();
+                    check(document.querySelectorAll('svg.chart circle').length===2,'jump markers');
+                    document.querySelector('[data-stream="live"]').click();
+                    check(document.body.innerText.includes('双标记测量'),'sim');
+                    document.querySelector('[data-stream="relative"]').click();
+                    document.querySelector('[data-part="stable"]').click();
                     return 'OK';
                 })()
                 """
                 print(try await view.evaluateJavaScript(js) ?? "unknown")
-                for page in ["log","speed","recovery"] {
+                for page in ["log","speed","recovery","fusion"] {
                     _=try await view.evaluateJavaScript("switchPage('"+page+"')")
                     try await Task.sleep(nanoseconds:360_000_000)
                     let text=try await view.evaluateJavaScript("document.body.innerText.slice(0,135)")
