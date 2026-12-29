@@ -1,9 +1,11 @@
 """Display-only latest sample. No device, lease, state change, or controller lock."""
 import time,math
 from .model_preview import Overview,MeasuredArm
+from .estimation import EncoderTrack,options
 
 class PoseFeed:
     def __init__(self):
+        self.encoder=EncoderTrack()
         self.view=Overview()
         self.owner=None
         self.stamps=None
@@ -29,6 +31,7 @@ class PoseFeed:
         key=(id(controller),id(cam),generation,epoch)
         if self.owner!=key:
             self.owner=key;self.view.clear();self.stamps=None
+            self.encoder.reset()
             self.wrist_stamp=self.wrist_q=None
         stamps=tuple(x.stamp_ns for x in snap.arm)
         if min(stamps)<=0 or max(stamps)-min(stamps)>45_000_000:return None
@@ -37,6 +40,11 @@ class PoseFeed:
         g=controller.config.gripper
         value=(snap.gripper.q-controller._gripper_wrap_offset-g.closed_rad)/(g.open_rad-g.closed_rad)
         if not math.isfinite(value) or not all(map(math.isfinite,q)):return None
+        if options().arm:
+            dps=[math.degrees(getattr(x,'dq',0.)) for x in snap.arm]
+            smooth=self.encoder.push(stamps,q,dps)
+            if smooth is None:return None
+            q=tuple(smooth)
         grip=min(1.,max(0.,value))
         part=(4 if host.usb.pull_locked else 2 if host.usb.occupied else
               1 if host.active_action=='usbInsert' or host.next_action=='usbInsert' else

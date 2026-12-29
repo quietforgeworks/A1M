@@ -1,0 +1,7 @@
+{
+  "arm": true,
+  "images": true,
+  "relative": true,
+  "reject_isolated_middle": true,
+  "lateral_assist": true
+}
