@@ -330,7 +330,9 @@ class Desktop:
                     _job_recording(current,d['action'],Path(file.name).stem,event,fields,_view)
                 log(event,**fields)
                 if event=='alignment':
-                    estimate=getattr(getattr(job,'paired_estimator',None),'last',None)
+                    estimates=[f.last for f in (getattr(job,'edge_estimator',None),getattr(job,'paired_estimator',None))
+                               if f is not None and f.last is not None]
+                    estimate=max(estimates,key=lambda x:x['stamp'],default=None)
                     if (estimate and estimate['state']=='track' and estimate['count']>=3
                             and not (job.engaged or job.contact_sent or job.hold_for_contact)
                             and 0<=time.monotonic_ns()-estimate['stamp']<150_000_000):

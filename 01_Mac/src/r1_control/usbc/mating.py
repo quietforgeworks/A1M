@@ -106,6 +106,20 @@ def observe(job,s,q,now,*,free):
     raw=p
     p=job.corrected_tip(p,r)
     from .world_model import update
+    # "inferred" can refer to the unseen far corners. Use only the measured
+    # near pair already reconstructed by edge_target at this exposure.
+    fusion=getattr(job,'edge_estimator',None)
+    if fusion is not None and t is not None and f is not None:
+        good=(f.edge is not None and getattr(f,'measured_marks',0)>=2
+              and getattr(f,'housing',None) is None and not getattr(f,'terminal_only',False)
+              and not getattr(s,'contact_occluded',False) and not getattr(s.seat,'obstructed',False)
+              and 0<=now-stamp<150_000_000 and 0<=s.wrist.age<.15)
+        epoch=(id(s.cam),getattr(s.wrist,'generation',0),getattr(job.tr,'model_epoch',0),
+               free,job.engaged,job.contact_sent,getattr(job,'separation_epoch',0),
+               cfg.get('_paired_grip'),getattr(job,'grip_reseat_required',False))
+        reading=fusion.sample(epoch,stamp,q,t,cfg,direct=good)
+        if reading is not None:
+            job.log("kalman_relative",source="near_pair",**reading,contact=not free)
     job.relative_reading=None
     if t is not None and cfg.get('_outline_datum') and hasattr(job,'face_datum'):
         gap=float((p-t.xyz)@axes(t)[:,2])

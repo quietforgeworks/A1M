@@ -292,6 +292,7 @@ class ImageTracks:
         self.grip = PixelSignal([0.85, 0.85], 1800.0, 750.0, 32.0, radius=8.0)
         self.previous = {}
         self.generation = {}
+        self.wrist_source = None
 
     def observe(self, shot, epoch):
         key = (id(shot.cam), epoch, shot.occupied)
@@ -306,18 +307,27 @@ class ImageTracks:
         hidden = getattr(shot, "contact_occluded", False)
         held = getattr(shot, "held", None)
         face = shot.face
+        pixel = None
+        raw_edge = None
+        if not hidden and face is not None and not getattr(face, "recenter_only", False):
+            if not getattr(face, "inferred", False):
+                pixel = getattr(face, "center", None)
+            elif (
+                getattr(face, "measured_marks", 0) >= 2
+                and getattr(face, "housing", None) is None
+                and np.shape(getattr(face, "edge", None)) == (2, 2)
+            ):
+                raw_edge = np.asarray(face.edge, float).mean(axis=0)
+                pixel = raw_edge
+        if pixel is not None:
+            source = "edge" if raw_edge is not None else "center"
+            if source != self.wrist_source:
+                self.wrist.reset()
+                self.previous.pop("wrist", None)
+                self.wrist_source = source
         for role, frame, point in (
             ("scene", shot.scene, shot.point),
-            (
-                "wrist",
-                shot.wrist,
-                None
-                if hidden
-                or face is None
-                or getattr(face, "recenter_only", False)
-                or getattr(face, "inferred", False)
-                else getattr(face, "center", None),
-            ),
+            ("wrist", shot.wrist, pixel),
             ("grip", shot.wrist, None if hidden or held is None else getattr(held, "lip", None)),
         ):
             if frame is None:
@@ -337,6 +347,15 @@ class ImageTracks:
                     reading = track.display_only(stamp)
                 self.previous[role] = reading
             if reading is not None:
+                if role == "wrist" and raw_edge is not None and reading.measured:
+                    # Apply the measured pair's translation to the drawing only.
+                    reading = Estimate(
+                        reading.value - raw_edge + face.center,
+                        reading.sigma,
+                        reading.stamp,
+                        reading.count,
+                        reading.state,
+                    )
                 out[role] = reading
             elif point is not None and track.pending is not None:
                 # Hold expired. Never repaint a rejected observation as live.
