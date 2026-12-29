@@ -238,3 +238,90 @@ def test_parameter_check_cannot_enter_a_motion_sweep(monkeypatch):
         assert not run.called and host.arm is None
     finally:
         host.usb.close()
+
+
+@pytest.mark.parametrize(
+    "prior_count,opened,expected",
+    [(1, True, EndCycle), (2, True, RuntimeError), (0, False, RuntimeError)],
+)
+def test_lift_replan_never_reenters_servo(monkeypatch, prior_count, opened, expected):
+    job = rehearsal()
+    job.finishing = True
+    job.opened = opened
+    job.fails = prior_count
+    job.finish.side_effect = Replan("lift")
+    monkeypatch.setattr(flow.continuation, "recover_lift_planning", lambda *a: False)
+    with pytest.raises(expected):
+        flow.run(job, settings.Workflow())
+    assert job.fails == prior_count + 1
+    for handler in (job.advance, job.refine, job.locate):
+        handler.assert_not_called()
+    check_exit(job)
+
+
+@pytest.mark.parametrize("contact,near", list(itertools.product([False, True], repeat=2)))
+def test_third_replan_keeps_contact_state_or_reobserves(monkeypatch, contact, near):
+    from threading import Lock
+    from r1_control.usbc import departure
+
+    job = rehearsal()
+    job.occupied = False
+    job.contact_sent = contact
+    job.fails = 2
+    job.target = object()
+    job.near = near
+    job.edge_mode = False
+    job.fit = Mock()
+    job.d.arm._lock = Lock()
+    job.arm.op = NS(feedback=lambda **kw: (None, None))
+    job.arm.read = Mock(return_value={})
+    job.check_held = Mock()
+    job.refine.side_effect = Replan("stalled")
+    monkeypatch.setattr(departure, "wrist_window", lambda *a: None)
+    monkeypatch.setattr(flow.continuation, "recover_lift_planning", lambda *a: False)
+    monkeypatch.setattr(flow.continuation, "pause_for_view", lambda *a: False)
+    with pytest.raises(RuntimeError if contact else EndCycle):
+        flow.run(job, settings.Workflow())
+    job.advance.assert_not_called()
+    if contact:
+        assert job.target is not None and not job.motion.reset.called
+    else:
+        assert job.fails == 0 and (job.target is not None) == near
+        job.motion.reset.assert_called_once()
+    check_exit(job)
+
+
+@pytest.mark.parametrize("age", [0.29999, 0.30])
+def test_overlay_and_caption_use_one_freshness_decision(monkeypatch, age):
+    from r1_control.usbc import tracking
+
+    scene = NS(image=np.zeros((480, 640, 3), np.uint8), seq=1)
+    reads = []
+
+    class CameraFrame:
+        seq = scene.seq
+        image = scene.image
+
+        @property
+        def age(self):
+            reads.append(True)
+            return age if len(reads) == 1 else 0.31
+
+    draw = Mock()
+    monkeypatch.setattr(tracking, "draw_forecast", draw)
+    tracker = tracking.Tracker(parallel=False)
+    try:
+        snap = tracking.Snapshot(
+            object(),
+            CameraFrame(),
+            None,
+            None,
+            None,
+            None,
+            forecast=NS(observed=True, velocity=(0.0, 0.0)),
+        )
+        info = tracker.preview(snap, include_model=False)
+        assert draw.called == ("实测" in info["sceneNote"]) == (age < 0.30)
+        assert len(reads) == 1
+    finally:
+        tracker.close()
