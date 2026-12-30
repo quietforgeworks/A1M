@@ -32,3 +32,6 @@
 **/__pycache__/
 **/.pytest_cache/
 **/.ruff_cache/
+
+!/A1M.code-workspace
+!/VS-Code.md

@@ -1,0 +1,51 @@
+{
+  "folders": [
+    {
+      "name": "A1M 源码",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder}/01_Mac/.venv/bin/python",
+    "python.analysis.extraPaths": [
+      "${workspaceFolder}/01_Mac/src",
+      "${workspaceFolder}/01_Mac/legacy_engine"
+    ]
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "编译并打开 A1M 离线预览",
+        "type": "shell",
+        "command": "./build.sh && exec /usr/bin/open -n \"01_操作台/R1-7A 工作台 A1M.app\" --args --ui-review",
+        "options": {
+          "cwd": "${workspaceFolder:A1M 源码}",
+          "shell": {
+            "executable": "/bin/bash",
+            "args": [
+              "-c"
+            ]
+          }
+        },
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "A1M 无硬件自检",
+        "type": "process",
+        "command": "/bin/bash",
+        "args": [
+          "${workspaceFolder:A1M 源码}/无硬件自检.command"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:A1M 源码}"
+        },
+        "problemMatcher": []
+      }
+    ]
+  }
+}
